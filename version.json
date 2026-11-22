@@ -1,48 +1,38 @@
 {
-    "version":  "2.40.0",
-    "build":  68,
-    "releaseDate":  "2026-11-17",
+    "version":  "2.41.0",
+    "build":  69,
+    "releaseDate":  "2026-11-22",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.40.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.40.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.40.0/Reesh_setup.exe",
-    "windowsSha256":  "4a0d7e129f14e1057b0ef6254344725669f9f79e65ce0d8b4919895947a432fd",
-    "androidSha256":  "855841eb99db4b5bcd5d261ec4e2d41b7b5cec8cc5e8f2c087a0654f6f6b3c7a",
-    "title":  "منظومة ريش v2.40.0 — تقارير مرور أدق وصلاحيات أحكم",
-    "titleEn":  "Reesh ERP v2.40.0 — More Accurate Visit Reports and Tighter Permissions",
-    "summary":  "تقرير المرور البيطري يعرض آخر وزن مسجل ومعامل التحويل الصحيح، وتعديل تقرير قديم يحتفظ بدورته، مع إحكام صلاحيات طلبات الأيام الفائتة.",
-    "summaryEn":  "Visit reports show the latest recorded weight and the correct FCR, editing an old report keeps its own cycle, and missing-day request permissions are tightened.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.41.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.41.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.41.0/Reesh_setup.exe",
+    "windowsSha256":  "b9e6a1a833c29cc1bef38dadd17d74bab7e79491ce23ea04e041d8d312dc7d86",
+    "androidSha256":  "b7876e52998900ed1cf0093a3e9fd54a90bb1a93fab0e352b090290890f80334",
+    "title":  "منظومة ريش v2.41.0 — اتصال لحظي أكثر ثباتاً",
+    "titleEn":  "Reesh ERP v2.41.0 — More Stable Live Updates",
+    "summary":  "إذا تأخر الخادم في فتح التحديث اللحظي تبقى البيانات معروضة ويُعاد الاتصال تلقائياً، بدل رسالة الخطأ وظهور المزارع صفراً.",
+    "summaryEn":  "If the server is slow to open live updates, data stays on screen and the app reconnects on its own, instead of showing an error and zero farms.",
     "highlights":  [
-                       "الوزن ومعامل التحويل في تقرير المرور من آخر يوم وزن، مع تاريخه",
-                       "تعديل تقرير مرور قديم يحتفظ برقم دورته ونوعها",
-                       "اعتماد طلبات الأيام الفائتة للطبيب والإدارة فقط"
+                       "لا تظهر رسالة انتهاء مهلة الاتصال اللحظي بعد الآن",
+                       "عدد المزارع والتنبيهات يبقى ظاهراً عند ضعف الاتصال",
+                       "إعادة الاتصال تلقائياً مع جلب أحدث البيانات"
                    ],
     "highlightsEn":  [
-                         "Weight and FCR in visit reports come from the latest weighing, with its date",
-                         "Editing an old visit report keeps its own cycle number and type",
-                         "Only the vet and management can approve missing-day requests"
+                         "The live connection timeout message no longer appears",
+                         "Farm counts and alerts stay visible on a weak connection",
+                         "Automatic reconnection that fetches the latest data"
                      ],
     "changelog":  [
                       {
-                          "category":  "التقارير",
-                          "categoryEn":  "Reports",
+                          "category":  "الاستقرار",
+                          "categoryEn":  "Stability",
                           "items":  [
-                                        "إذن اليوم الفائت يعود إذا فشل حفظ التقرير",
-                                        "رسائل تسوية العلف بالإنجليزية في الواجهة الإنجليزية"
+                                        "فتح التقرير من الإشعار لا يُخفي المزارع والتقارير عند تأخر الخادم",
+                                        "الأخطاء الحقيقية مثل الصلاحيات تبقى ظاهرة كما هي"
                                     ],
                           "itemsEn":  [
-                                          "A missing-day permission is restored if saving the report fails",
-                                          "Feed adjustment messages are in English in the English interface"
-                                      ]
-                      },
-                      {
-                          "category":  "الأمان",
-                          "categoryEn":  "Security",
-                          "items":  [
-                                        "الحساب المعطّل لا يصل إلى تفاصيل تقارير المرور وإعدادات الإشعارات"
-                                    ],
-                          "itemsEn":  [
-                                          "A deactivated account cannot reach visit report details or notification settings"
+                                          "Opening a report from a notification no longer hides farms and reports when the server is slow",
+                                          "Real errors such as permission problems are still shown"
                                       ]
                       }
                   ],
