@@ -1,36 +1,38 @@
 {
-    "version":  "2.45.0",
-    "build":  73,
+    "version":  "2.46.0",
+    "build":  74,
     "releaseDate":  "2026-11-30",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.45.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.45.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.45.0/Reesh_setup.exe",
-    "windowsSha256":  "f7929b1080e346f16231fc8b5d7342b0d4119dbd734d476ac8da77001ec776a3",
-    "androidSha256":  "a07a9422a118dacc00f3eb25d1782a27cd5cfd10eca8c51b290836fa09834ab0",
-    "title":  "منظومة ريش v2.45.0 — العلف والسولار لكل طائر",
-    "titleEn":  "Reesh ERP v2.45.0 — Feed and Diesel per Bird",
-    "summary":  "كارت الأداء يعرض العلف اليومي لكل طائر مقابل جدول السلالة، واستهلاك السولار لكل طائر، والواجهة الإنجليزية تسمي الرعاية البيطرية Veterinary Care.",
-    "summaryEn":  "The performance card shows daily feed per bird against the breed standard and diesel per bird, and the English interface now calls vet care Veterinary Care.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.46.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.46.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.46.0/Reesh_setup.exe",
+    "windowsSha256":  "8717147f160d9b0deb0eb0786a059514d9b6325ddd7f6cc665562e3fade83c6d",
+    "androidSha256":  "55dd1b78c45034fc811c77e364a41ed8833477c9322430e2669c40039389c871",
+    "title":  "منظومة ريش v2.46.0 — الاستهلاك الفعلي للسولار",
+    "titleEn":  "Reesh ERP v2.46.0 — Actual Diesel Use",
+    "summary":  "قياس رصيد خزان السولار في التقرير اليومي، والمتبقي عند إنهاء الدورة يُرحَّل للتالية، والسولار لكل طائر يُحسب من الاستهلاك الفعلي.",
+    "summaryEn":  "Diesel tank measurement in the daily report, the remaining diesel at cycle end carries to the next cycle, and diesel per bird uses actual consumption.",
     "highlights":  [
-                       "رسم العلف اليومي لكل طائر بالجرام مقابل جدول السلالة",
-                       "السولار لكل طائر بالمل ولكل 1000 طائر، مع منحنى تراكمي",
-                       "Veterinary Care بدل Health Protocol في الواجهة الإنجليزية"
+                       "خانة قياس رصيد خزان السولار في التقرير اليومي يوم القياس",
+                       "المتبقي يُطلب عند إنهاء الدورة ويُرحَّل للدورة التالية",
+                       "المستهلك الفعلي لكل طائر، والمستهلك بين كل قياسين"
                    ],
     "highlightsEn":  [
-                         "Daily feed per bird in grams against the breed standard",
-                         "Diesel per bird in ml and per 1,000 birds, with a cumulative curve",
-                         "Veterinary Care replaces Health Protocol in the English interface"
+                         "A diesel tank measurement field in the daily report on measuring days",
+                         "Remaining diesel is asked when ending the cycle and carries to the next cycle",
+                         "Actual diesel per bird, and use between tank measurements"
                      ],
     "changelog":  [
                       {
                           "category":  "التحليلات",
                           "categoryEn":  "Analytics",
                           "items":  [
-                                        "السولار لكل طائر = إجمالي السولار المسجل ÷ الطيور في آخر تقرير (نهاية الدورة عند إغلاقها)"
+                                        "المستهلك = رصيد أول الدورة + الوارد − آخر قياس للخزان، ÷ الطيور في آخر تقرير",
+                                        "يظهر «تقديري» حتى يُقاس الخزان مرتين"
                                     ],
                           "itemsEn":  [
-                                          "Diesel per bird = total diesel recorded ÷ live birds in the latest report (the end of the cycle once it closes)"
+                                          "Use = opening balance + diesel received − last tank measurement, ÷ birds in the latest report",
+                                          "Shown as an estimate until the tank is measured twice"
                                       ]
                       }
                   ],
