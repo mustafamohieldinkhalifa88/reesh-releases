@@ -1,40 +1,36 @@
 {
-    "version":  "2.44.0",
-    "build":  72,
+    "version":  "2.45.0",
+    "build":  73,
     "releaseDate":  "2026-11-30",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.44.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.44.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.44.0/Reesh_setup.exe",
-    "windowsSha256":  "e06674ab369cf1bdc7b1191dce5f17d5bd17fe10bfc54d3c8a1426d1f65e3927",
-    "androidSha256":  "93b3c4331120cbdc87ff57ccd24d95fabe8739e4f33a5eea56f49ef38a76e7d0",
-    "title":  "منظومة ريش v2.44.0 — رقابة الصيدلية وتكلفة الأدوية",
-    "titleEn":  "Reesh ERP v2.44.0 — Pharmacy Control and Medicine Cost",
-    "summary":  "تنبيهات يومية لنقص الرصيد وقرب انتهاء الصلاحية، وجرد الصيدلية بالتشغيلة، وتكلفة أدوية كل دورة، وتقرير الصيدلية لأي فترة.",
-    "summaryEn":  "Daily alerts for low stock and expiring medicines, pharmacy stock count by batch, medicine cost per cycle, and a pharmacy report for any period.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.45.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.45.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.45.0/Reesh_setup.exe",
+    "windowsSha256":  "f7929b1080e346f16231fc8b5d7342b0d4119dbd734d476ac8da77001ec776a3",
+    "androidSha256":  "a07a9422a118dacc00f3eb25d1782a27cd5cfd10eca8c51b290836fa09834ab0",
+    "title":  "منظومة ريش v2.45.0 — العلف والسولار لكل طائر",
+    "titleEn":  "Reesh ERP v2.45.0 — Feed and Diesel per Bird",
+    "summary":  "كارت الأداء يعرض العلف اليومي لكل طائر مقابل جدول السلالة، واستهلاك السولار لكل طائر، والواجهة الإنجليزية تسمي الرعاية البيطرية Veterinary Care.",
+    "summaryEn":  "The performance card shows daily feed per bird against the breed standard and diesel per bird, and the English interface now calls vet care Veterinary Care.",
     "highlights":  [
-                       "حد أدنى لكل دواء وتنبيه يومي عند النزول عنه وقبل انتهاء الصلاحية",
-                       "تفاصيل الدواء بتشغيلاته، وتسجيل الهالك وتسوية الجرد بسبب",
-                       "تكلفة أدوية الدورة وتقرير الصيدلية لفترة"
+                       "رسم العلف اليومي لكل طائر بالجرام مقابل جدول السلالة",
+                       "السولار لكل طائر بالمل ولكل 1000 طائر، مع منحنى تراكمي",
+                       "Veterinary Care بدل Health Protocol في الواجهة الإنجليزية"
                    ],
     "highlightsEn":  [
-                         "Minimum stock per medicine with daily alerts when low and before expiry",
-                         "Medicine details by batch, with waste and stock count recorded with a reason",
-                         "Medicine cost per cycle and a pharmacy report for a period"
+                         "Daily feed per bird in grams against the breed standard",
+                         "Diesel per bird in ml and per 1,000 birds, with a cumulative curve",
+                         "Veterinary Care replaces Health Protocol in the English interface"
                      ],
     "changelog":  [
                       {
-                          "category":  "صيدلية الشركة",
-                          "categoryEn":  "Company Pharmacy",
+                          "category":  "التحليلات",
+                          "categoryEn":  "Analytics",
                           "items":  [
-                                        "تنبيه بالدواء المنتهي الذي ما زال في المخزن حتى يُسجَّل هالكاً",
-                                        "التقرير المجمع للدورة يعرض تكلفة كل دواء وإجماليها لمن يرى الأسعار",
-                                        "الأدوية الأكثر استهلاكاً والمصروف لكل مزرعة وقيمته"
+                                        "السولار لكل طائر = إجمالي السولار المسجل ÷ الطيور في آخر تقرير (نهاية الدورة عند إغلاقها)"
                                     ],
                           "itemsEn":  [
-                                          "An alert for expired medicine still in stock until it is recorded as waste",
-                                          "The cycle report shows each medicine\u0027s cost and the total to those who can see prices",
-                                          "Most used medicines and the value issued to each farm"
+                                          "Diesel per bird = total diesel recorded ÷ live birds in the latest report (the end of the cycle once it closes)"
                                       ]
                       }
                   ],
