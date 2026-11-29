@@ -1,40 +1,40 @@
 {
-    "version":  "2.43.0",
-    "build":  71,
+    "version":  "2.44.0",
+    "build":  72,
     "releaseDate":  "2026-11-30",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.43.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.43.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.43.0/Reesh_setup.exe",
-    "windowsSha256":  "3d2d57846c87df30366bfbdd1d52b651459eada8fc4897a372e5810139ed4ef9",
-    "androidSha256":  "cf001b658d7556a7affffeacba6c6cf62d905e7aab553a5fe093c0b228b8e81c",
-    "title":  "منظومة ريش v2.43.0 — سحب الأدوية في التقرير اليومي والمرتجع",
-    "titleEn":  "Reesh ERP v2.43.0 — Medicine Use in Daily Reports and Returns",
-    "summary":  "العلاج في التقرير اليومي يسحب من رصيد أدوية المزرعة ويعمل مع الرعاية البيطرية، والمتبقي يُرجع للصيدلية أو يُسجَّل هالكاً قبل إغلاق الدورة.",
-    "summaryEn":  "Treatments in the daily report draw from the farm medicine stock and work with vet care, and leftovers are returned or recorded as waste before closing the cycle.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.44.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.44.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.44.0/Reesh_setup.exe",
+    "windowsSha256":  "e06674ab369cf1bdc7b1191dce5f17d5bd17fe10bfc54d3c8a1426d1f65e3927",
+    "androidSha256":  "93b3c4331120cbdc87ff57ccd24d95fabe8739e4f33a5eea56f49ef38a76e7d0",
+    "title":  "منظومة ريش v2.44.0 — رقابة الصيدلية وتكلفة الأدوية",
+    "titleEn":  "Reesh ERP v2.44.0 — Pharmacy Control and Medicine Cost",
+    "summary":  "تنبيهات يومية لنقص الرصيد وقرب انتهاء الصلاحية، وجرد الصيدلية بالتشغيلة، وتكلفة أدوية كل دورة، وتقرير الصيدلية لأي فترة.",
+    "summaryEn":  "Daily alerts for low stock and expiring medicines, pharmacy stock count by batch, medicine cost per cycle, and a pharmacy report for any period.",
     "highlights":  [
-                       "الدواء من رصيد المزرعة في كل علاج، مع الكمية المسحوبة والرصيد المتاح",
-                       "مرتجع سليم يعود للصيدلية وهالك لا يعود، باعتماد الطبيب",
-                       "لا تُغلق الدورة قبل تسوية رصيد الأدوية"
+                       "حد أدنى لكل دواء وتنبيه يومي عند النزول عنه وقبل انتهاء الصلاحية",
+                       "تفاصيل الدواء بتشغيلاته، وتسجيل الهالك وتسوية الجرد بسبب",
+                       "تكلفة أدوية الدورة وتقرير الصيدلية لفترة"
                    ],
     "highlightsEn":  [
-                         "Farm-stock medicine on every treatment, with the withdrawn quantity and available balance",
-                         "Usable returns go back to the pharmacy and waste does not, with vet approval",
-                         "A cycle can\u0027t close until its medicine balance is settled"
+                         "Minimum stock per medicine with daily alerts when low and before expiry",
+                         "Medicine details by batch, with waste and stock count recorded with a reason",
+                         "Medicine cost per cycle and a pharmacy report for a period"
                      ],
     "changelog":  [
                       {
                           "category":  "صيدلية الشركة",
                           "categoryEn":  "Company Pharmacy",
                           "items":  [
-                                        "اختيار الدواء يملأ الاسم والتصنيف وأيام السحب، ويُربط تلقائياً ببند الرعاية البيطرية المطابق",
-                                        "تحويل دواء بين المزارع وتسوية رصيد المزرعة بسبب مكتوب",
-                                        "PDF التقرير اليومي يعرض المسحوب والرصيد، والتقرير المجمع يعرض حركة كل دواء"
+                                        "تنبيه بالدواء المنتهي الذي ما زال في المخزن حتى يُسجَّل هالكاً",
+                                        "التقرير المجمع للدورة يعرض تكلفة كل دواء وإجماليها لمن يرى الأسعار",
+                                        "الأدوية الأكثر استهلاكاً والمصروف لكل مزرعة وقيمته"
                                     ],
                           "itemsEn":  [
-                                          "Choosing a medicine fills the name, category and withdrawal days, and links the matching vet care item",
-                                          "Transfer medicines between farms and adjust a farm stock with a written reason",
-                                          "The daily PDF shows the withdrawn quantity and balance, and the cycle report shows each medicine\u0027s movement"
+                                          "An alert for expired medicine still in stock until it is recorded as waste",
+                                          "The cycle report shows each medicine\u0027s cost and the total to those who can see prices",
+                                          "Most used medicines and the value issued to each farm"
                                       ]
                       }
                   ],
