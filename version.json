@@ -1,38 +1,42 @@
 {
-    "version":  "2.41.0",
-    "build":  69,
-    "releaseDate":  "2026-11-22",
+    "version":  "2.42.0",
+    "build":  70,
+    "releaseDate":  "2026-11-29",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.41.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.41.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.41.0/Reesh_setup.exe",
-    "windowsSha256":  "b9e6a1a833c29cc1bef38dadd17d74bab7e79491ce23ea04e041d8d312dc7d86",
-    "androidSha256":  "b7876e52998900ed1cf0093a3e9fd54a90bb1a93fab0e352b090290890f80334",
-    "title":  "منظومة ريش v2.41.0 — اتصال لحظي أكثر ثباتاً",
-    "titleEn":  "Reesh ERP v2.41.0 — More Stable Live Updates",
-    "summary":  "إذا تأخر الخادم في فتح التحديث اللحظي تبقى البيانات معروضة ويُعاد الاتصال تلقائياً، بدل رسالة الخطأ وظهور المزارع صفراً.",
-    "summaryEn":  "If the server is slow to open live updates, data stays on screen and the app reconnects on its own, instead of showing an error and zero farms.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.42.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.42.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.42.0/Reesh_setup.exe",
+    "windowsSha256":  "d88d586cc32854f40c3ce2aab84b942dca218025c80c6d5168da011cbe1e002d",
+    "androidSha256":  "7edf80c89ad5a134ca09ec37426169a924d43bef5ce72e352f4e2327f4a5794a",
+    "title":  "منظومة ريش v2.42.0 — صيدلية الشركة وصرف الأدوية للمزارع",
+    "titleEn":  "Reesh ERP v2.42.0 — Company Pharmacy and Medicine Issue to Farms",
+    "summary":  "صيدلية للشركة بدليل أدوية ووارد من المورّدين بالتشغيلة والصلاحية، وطلب صرف من المهندس يعتمده الطبيب، واستلام يُضاف لرصيد المزرعة.",
+    "summaryEn":  "A company pharmacy with a medicine list and supplier purchases by batch and expiry, farm requests approved by the vet, and receipt that adds to the farm stock.",
     "highlights":  [
-                       "لا تظهر رسالة انتهاء مهلة الاتصال اللحظي بعد الآن",
-                       "عدد المزارع والتنبيهات يبقى ظاهراً عند ضعف الاتصال",
-                       "إعادة الاتصال تلقائياً مع جلب أحدث البيانات"
+                       "دليل أدوية الشركة: الاسم العلمي والتجاري، النوع، وحدة الصرف، حجم العبوة، أيام السحب",
+                       "وارد الصيدلية بالتشغيلة وتاريخ الصلاحية والسعر، والصرف من الأقرب انتهاءً",
+                       "طلب صرف من المهندس، واعتماد كامل أو جزئي، وتأكيد الاستلام برصيد للمزرعة"
                    ],
     "highlightsEn":  [
-                         "The live connection timeout message no longer appears",
-                         "Farm counts and alerts stay visible on a weak connection",
-                         "Automatic reconnection that fetches the latest data"
+                         "Company medicine list: generic and trade name, type, issue unit, pack size, withdrawal days",
+                         "Pharmacy purchases with batch, expiry and price, issued nearest-expiry first",
+                         "Engineer requests, full or partial approval, and confirmed receipt into the farm stock"
                      ],
     "changelog":  [
                       {
-                          "category":  "الاستقرار",
-                          "categoryEn":  "Stability",
+                          "category":  "صيدلية الشركة",
+                          "categoryEn":  "Company Pharmacy",
                           "items":  [
-                                        "فتح التقرير من الإشعار لا يُخفي المزارع والتقارير عند تأخر الخادم",
-                                        "الأخطاء الحقيقية مثل الصلاحيات تبقى ظاهرة كما هي"
+                                        "لا يُصرف دواء منتهي الصلاحية ولا أكثر من رصيد الصيدلية",
+                                        "فرق الاستلام يُبلَّغ للطبيب، فيعيده للرصيد أو يسجّله فاقداً",
+                                        "الأسعار والتشغيلات لمدير الصيدلية ومدير الحسابات فقط",
+                                        "إشعارات للطلب والاعتماد والرفض، وتفتح الطلب مباشرة"
                                     ],
                           "itemsEn":  [
-                                          "Opening a report from a notification no longer hides farms and reports when the server is slow",
-                                          "Real errors such as permission problems are still shown"
+                                          "Expired medicines and quantities above the pharmacy stock are never issued",
+                                          "A receipt shortage is reported to the vet, who returns it to stock or records it as lost",
+                                          "Prices and batches are visible only to the pharmacy manager and the accounts manager",
+                                          "Notifications for requests, approvals and rejections open the request directly"
                                       ]
                       }
                   ],
