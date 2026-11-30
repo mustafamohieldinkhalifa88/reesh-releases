@@ -1,40 +1,68 @@
 {
-    "version":  "2.48.0",
-    "build":  76,
-    "releaseDate":  "2026-11-30",
+    "version":  "2.49.0",
+    "build":  77,
+    "releaseDate":  "2026-12-01",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.48.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.48.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.48.0/Reesh_setup.exe",
-    "windowsSha256":  "d83d6e488ba70be5476fcefbd4dd5256e3fd239b66564740ba76ad6f05e31ab8",
-    "androidSha256":  "61bbb76ac4340af085a3edd962b76fa23727f770ffcc57f8e73113608ac22882",
-    "title":  "منظومة ريش v2.48.0 — البيع وتصفية الدورة",
-    "titleEn":  "Reesh ERP v2.48.0 — Sales and Cycle Settlement",
-    "summary":  "دفعات البيع من كارتة الميزان والسردة كبيع مستقل، وتقرير تصفية يحسب الحيوية ومتوسط العمر المرجّح ومعامل التحويل والكفاءة الأوروبي ومطابقة الطيور.",
-    "summaryEn":  "Sales from weighbridge tickets with culls as separate sales, and a settlement report with livability, weighted age, FCR, EPEF and a bird reconciliation.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.49.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.49.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.49.0/Reesh_setup.exe",
+    "windowsSha256":  "868eb37197e025b1363eb44e0c03534af9df18a0a0d7b5762541ae0d874e4eeb",
+    "androidSha256":  "34283649456b3b8fe3b73c64ca4d601aea384ad49e57a23ea35758d18a4ac65a",
+    "title":  "منظومة ريش v2.49.0 — تكلفة الدورة والرواتب ونقل العمال",
+    "titleEn":  "Reesh ERP v2.49.0 — Cycle Cost, Salaries and Worker Transfers",
+    "summary":  "صافي ربح الدورة وتكلفة الكيلو من ورقة تكلفة وأسعار ثابتة، وأجور العمال اليومية ورواتب المهندسين والأطباء الشهرية والإجازات المدفوعة، ونقل العمال والمهندسين بين المزارع مع حساب أيام كل مزرعة.",
+    "summaryEn":  "Cycle net profit and cost per kg from a cost sheet, daily worker wages, monthly engineer and vet salaries with paid vacations, and transfers of workers and engineers between farms with each farm\u0027s days.",
     "highlights":  [
-                       "عربية التاجر: القائم − الفارغ = الصافي، والعدد والسعر",
-                       "السردة دفعة بيع مستقلة بسعرها",
-                       "تقرير التصفية: الحيوية، العمر المرجّح بعدد الطيور، التحويل، الكفاءة الأوروبي، والعجز غير المفسَّر"
+                       "تكلفة الدورة وصافي الربح: كتاكيت وعلف وسولار وأدوية وأجور ورواتب ومصروفات",
+                       "الرواتب والإجازات: أجر العامل اليومي، ورواتب المهندسين والأطباء، والإجازة مدفوعة أو غير مدفوعة",
+                       "نقل العمال بطلب واعتماد، وكل مزرعة تتحمل أيام العامل فيها"
                    ],
     "highlightsEn":  [
-                         "Trader truck: loaded − empty = net, with count and price",
-                         "Culls as a separate sale at their own price",
-                         "Settlement: livability, bird-weighted age, FCR, EPEF and unexplained shortfall"
+                         "Cycle cost and net profit: chicks, feed, diesel, medicines, wages, salaries and expenses",
+                         "Salaries and vacations: daily worker wage, engineer and vet salaries, paid or unpaid vacation",
+                         "Worker transfers by request and approval, each farm carrying the worker\u0027s days on it"
                      ],
     "changelog":  [
                       {
-                          "category":  "البيع",
-                          "categoryEn":  "Sales",
+                          "category":  "التكلفة والربح",
+                          "categoryEn":  "Cost and profit",
                           "items":  [
-                                        "النافق على العربية يتحمله التاجر ولا يُخصم من المزرعة",
-                                        "تقرير التصفية PDF بالمؤشرات والإيراد وجدول الدفعات",
-                                        "يسجّل مهندس المزرعة وصاحب الشركة والطبيب المشرف"
+                                        "ورقة تكلفة يكتبها صاحب الشركة والطبيب المشرف: سعر الكتكوت، وسعر طن العلف ثابت للدورة، وسعر السولار، وبنود أخرى",
+                                        "تكلفة الكيلو والطائر وصافي الربح في شاشة البيع وتقرير التصفية",
+                                        "مصروفات العهد والسندات المعتمدة محسوبة، إلا السولار لأنه من قياس الخزان"
                                     ],
                           "itemsEn":  [
-                                          "Deaths on the truck are the trader\u0027s loss and are not deducted from the farm",
-                                          "Settlement PDF with indicators, revenue and the sales table",
-                                          "Recorded by the farm engineer, the company owner and the supervising vet"
+                                          "Cost sheet by the owner and supervising vet: chick price, a fixed feed price per ton, diesel price and other items",
+                                          "Cost per kg and per bird and net profit on the sales screen and settlement report",
+                                          "Approved custody and voucher expenses included, except diesel which comes from tank measurement"
+                                      ]
+                      },
+                      {
+                          "category":  "الرواتب والإجازات",
+                          "categoryEn":  "Salaries and vacations",
+                          "items":  [
+                                        "أجر العامل يومي: الأجر × أيام الحضور والإجازات المدفوعة",
+                                        "رواتب المهندسين والأطباء الشهرية يكتبها صاحب الشركة ومدير الحسابات",
+                                        "مدير الحسابات يحدد الإجازة مدفوعة أو غير مدفوعة"
+                                    ],
+                          "itemsEn":  [
+                                          "Daily worker wage: wage × days present and paid vacations",
+                                          "Monthly engineer and vet salaries set by the owner and accounts manager",
+                                          "The accounts manager marks vacations paid or unpaid"
+                                      ]
+                      },
+                      {
+                          "category":  "نقل العمال والمهندسين",
+                          "categoryEn":  "Transfers",
+                          "items":  [
+                                        "المهندس يطلب نقل العامل، والطبيب المشرف أو صاحب الشركة يعتمد",
+                                        "أيام العامل تبقى على كل مزرعة عمل فيها: في كشف حضورها وتكلفة دورتها",
+                                        "تاريخ نقل المهندس الفعلي ليُحسب راتب كل يوم على مزرعته"
+                                    ],
+                          "itemsEn":  [
+                                          "The engineer requests a worker transfer; the supervising vet or owner approves",
+                                          "The worker\u0027s days stay on each farm he worked on: in its attendance and cycle cost",
+                                          "The engineer\u0027s actual transfer date, so each day\u0027s salary goes to the right farm"
                                       ]
                       }
                   ],
