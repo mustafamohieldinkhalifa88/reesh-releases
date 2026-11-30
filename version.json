@@ -1,38 +1,34 @@
 {
-    "version":  "2.46.0",
-    "build":  74,
+    "version":  "2.47.0",
+    "build":  75,
     "releaseDate":  "2026-11-30",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.46.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.46.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.46.0/Reesh_setup.exe",
-    "windowsSha256":  "8717147f160d9b0deb0eb0786a059514d9b6325ddd7f6cc665562e3fade83c6d",
-    "androidSha256":  "55dd1b78c45034fc811c77e364a41ed8833477c9322430e2669c40039389c871",
-    "title":  "منظومة ريش v2.46.0 — الاستهلاك الفعلي للسولار",
-    "titleEn":  "Reesh ERP v2.46.0 — Actual Diesel Use",
-    "summary":  "قياس رصيد خزان السولار في التقرير اليومي، والمتبقي عند إنهاء الدورة يُرحَّل للتالية، والسولار لكل طائر يُحسب من الاستهلاك الفعلي.",
-    "summaryEn":  "Diesel tank measurement in the daily report, the remaining diesel at cycle end carries to the next cycle, and diesel per bird uses actual consumption.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.47.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.47.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.47.0/Reesh_setup.exe",
+    "windowsSha256":  "4dcb453133cd173bda2ec9e468bac8a40b01421db9c4dc9f1bfb64d4f03d93ed",
+    "androidSha256":  "0e33e3beae5c840fe0068107251645700c012d31268c82f9389c8fb6fb91b858",
+    "title":  "منظومة ريش v2.47.0 — تثبيت التحديث على ويندوز دون أخطاء",
+    "titleEn":  "Reesh ERP v2.47.0 — Error-Free Windows Updates",
+    "summary":  "مثبّت ويندوز يغلق ريش بنفسه قبل استبدال ملفاته، حتى لو كان يعمل بجانب الساعة، فلا تظهر رسالة Access is denied ولا تفتح نافذة بيضاء.",
+    "summaryEn":  "The Windows installer closes Reesh itself before replacing its files, even when it runs by the clock, so there is no Access is denied error or blank window.",
     "highlights":  [
-                       "خانة قياس رصيد خزان السولار في التقرير اليومي يوم القياس",
-                       "المتبقي يُطلب عند إنهاء الدورة ويُرحَّل للدورة التالية",
-                       "المستهلك الفعلي لكل طائر، والمستهلك بين كل قياسين"
+                       "المثبّت يغلق ريش قبل التثبيت وقبل إلغاء التثبيت",
+                       "الخروج قبل التحديث ينهي البرنامج تماماً"
                    ],
     "highlightsEn":  [
-                         "A diesel tank measurement field in the daily report on measuring days",
-                         "Remaining diesel is asked when ending the cycle and carries to the next cycle",
-                         "Actual diesel per bird, and use between tank measurements"
+                         "The installer closes Reesh before installing and before uninstalling",
+                         "Exiting before an update fully ends the program"
                      ],
     "changelog":  [
                       {
-                          "category":  "التحليلات",
-                          "categoryEn":  "Analytics",
+                          "category":  "ويندوز",
+                          "categoryEn":  "Windows",
                           "items":  [
-                                        "المستهلك = رصيد أول الدورة + الوارد − آخر قياس للخزان، ÷ الطيور في آخر تقرير",
-                                        "يظهر «تقديري» حتى يُقاس الخزان مرتين"
+                                        "إصلاح خطأ Access is denied أثناء التثبيت والنافذة البيضاء بعده"
                                     ],
                           "itemsEn":  [
-                                          "Use = opening balance + diesel received − last tank measurement, ÷ birds in the latest report",
-                                          "Shown as an estimate until the tank is measured twice"
+                                          "Fixed the Access is denied error during installation and the blank window after it"
                                       ]
                       }
                   ],
