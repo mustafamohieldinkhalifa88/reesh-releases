@@ -1,64 +1,38 @@
 {
-    "version":  "2.50.0",
-    "build":  78,
+    "version":  "2.51.0",
+    "build":  79,
     "releaseDate":  "2026-12-01",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.50.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.50.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.50.0/Reesh_setup.exe",
-    "windowsSha256":  "22ef4ab6a6350a7952f7fe6e4007cf88af51f6bdc25a084b347b9bcd3503d815",
-    "androidSha256":  "395a2c9c3068a1c614bbf58f82a49ab4e54bbda6b6af9b91f49b4ebb262c6603",
-    "title":  "منظومة ريش v2.50.0 — النشارة وإغلاق البياض والأمهات وتقييم الكفاءة",
-    "titleEn":  "Reesh ERP v2.50.0 — Sawdust, Layer and Breeder Closing, Efficiency Rating",
-    "summary":  "النشارة بالشكارة بالاستهلاك الفعلي من الجرد، وملخص إغلاق للبياض والأمهات بمؤشراتهما، وتحذير عند تسجيل بيع في فترة سحب دواء، وتقييم معامل الكفاءة مقارنة بجدول السلالة نفسها.",
-    "summaryEn":  "Sawdust in bags with actual use from stock counts, closing summaries for layers and breeders, a warning when recording a sale during a withdrawal period, and an efficiency rating against the same breed\u0027s standard.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.51.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.51.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.51.0/Reesh_setup.exe",
+    "windowsSha256":  "90789ea181072f3f21458ac959080cfa4031562ca0775fa68822e3b7cb6774bd",
+    "androidSha256":  "777ca79a5dce25ee618b95ae6ee773b4e1cdcb25d0b3b574aae29a61844ff012",
+    "title":  "منظومة ريش v2.51.0 — تقييم البياض والأمهات بجدول السلالة",
+    "titleEn":  "Reesh ERP v2.51.0 — Layer and Breeder Rating Against the Breed Standard",
+    "summary":  "ملخص إغلاق البياض والأمهات يقارن البيض لكل دجاجة وكتلة البيض ونسبة الفقس والخصوبة بجدول السلالة لنفس الأيام، بتقييم ممتاز / جيد / ضعيف.",
+    "summaryEn":  "The layer and breeder closing summary compares eggs per hen, egg mass, hatch % and fertility with the breed standard over the same days, rated excellent, good or weak.",
     "highlights":  [
-                       "النشارة: وارد وجرد بالشكارة، والمستهلك لكل 1000 طائر، وبندها في التكلفة",
-                       "البياض والأمهات: البيض لكل دجاجة، كتلة البيض، تحويل البيض، بيض التفريخ لكل أم ونسبة الفقس",
-                       "تقييم الكفاءة ممتاز / جيد / ضعيف مقارنة بجدول السلالة، وتحذير البيع في فترة السحب"
+                       "البياض: البيض وكتلة البيض لكل دجاجة مقابل القياسي",
+                       "الأمهات: البيض لكل أم ونسبة الفقس والخصوبة مقابل القياسي",
+                       "التقييم في الشاشة وفي تقرير التصفية PDF"
                    ],
     "highlightsEn":  [
-                         "Sawdust: bags received and counted, use per 1,000 birds, and its cost line",
-                         "Layers and breeders: eggs per hen, egg mass, egg FCR, hatching eggs per hen and hatch %",
-                         "Excellent / good / weak efficiency vs the breed standard, and a withdrawal-period sale warning"
+                         "Layers: eggs and egg mass per hen against the standard",
+                         "Breeders: eggs per hen, hatch % and fertility against the standard",
+                         "The rating on screen and in the settlement PDF"
                      ],
     "changelog":  [
                       {
-                          "category":  "النشارة",
-                          "categoryEn":  "Sawdust",
+                          "category":  "البياض والأمهات",
+                          "categoryEn":  "Layers and breeders",
                           "items":  [
-                                        "جرد رصيد النشارة في التقرير اليومي، والمتبقي اختياري عند إنهاء الدورة ويُرحَّل للتالية",
-                                        "سعر الشكارة في ورقة التكلفة، وبنود النشارة في العهد لا تُحسب مرتين"
+                                        "القياسي على أيام التقارير نفسها، ومعدَّل بالنافق القياسي عند كل عمر",
+                                        "الفقس والخصوبة بقياسي عمر القطيع يوم رص كل دفعة"
                                     ],
                           "itemsEn":  [
-                                          "Sawdust stock count in the daily report; the leftover is optional at cycle end and carries over",
-                                          "Price per bag in the cost sheet; sawdust items in custody are not counted twice"
-                                      ]
-                      },
-                      {
-                          "category":  "إغلاق الدورة والبيع",
-                          "categoryEn":  "Closing and sales",
-                          "items":  [
-                                        "ملخص البياض والأمهات بدل الكفاءة الأوروبي، وبيع الدجاج المستبعد كدفعات بيع",
-                                        "تقييم الكفاءة الأوروبي مقارنة بجدول نفس السلالة عند نفس العمر",
-                                        "لافتة تحذير وتأكيد عند تسجيل بيع والقطيع في فترة سحب دواء"
-                                    ],
-                          "itemsEn":  [
-                                          "Layer and breeder summaries instead of EPEF, with spent birds recorded as sales",
-                                          "EPEF rated against the same breed\u0027s standard at the same age",
-                                          "A warning and confirmation when recording a sale during a withdrawal period"
-                                      ]
-                      },
-                      {
-                          "category":  "الدليل والموقع",
-                          "categoryEn":  "Guide and website",
-                          "items":  [
-                                        "صور الصيدلية والبيع والتكلفة والرواتب ونقل العمال في دليل المستخدم",
-                                        "الكتيب التعريفي 11 صفحة بالصيدلية والبيع وصافي الربح"
-                                    ],
-                          "itemsEn":  [
-                                          "Pharmacy, sales, cost, salaries and transfer screenshots in the user guide",
-                                          "An 11-page brochure with the pharmacy, sales and net profit"
+                                          "The standard over the same report days, adjusted for standard mortality at each age",
+                                          "Hatch and fertility against the standard at the flock age on each set day"
                                       ]
                       }
                   ],
