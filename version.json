@@ -1,48 +1,38 @@
 {
-    "version":  "2.52.0",
-    "build":  80,
+    "version":  "2.53.0",
+    "build":  81,
     "releaseDate":  "2026-12-01",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.52.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.52.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.52.0/Reesh_setup.exe",
-    "windowsSha256":  "e5e6df3023dca15aeda67dda286e6bd3d23c793fea0877db8356bdefa0bafec7",
-    "androidSha256":  "ea81c5ba8894fe065f3968627fd682157946c83c81cbdafae7660f2b675044ab",
-    "title":  "منظومة ريش v2.52.0 — إيراد البيض في ربح البياض والأمهات",
-    "titleEn":  "Reesh ERP v2.52.0 — Egg Sales in Layer and Breeder Profit",
-    "summary":  "مبيعات البيض من مخزن البيض تدخل في إيراد دورة البياض والأمهات وصافي ربحها مع بيع الدجاج المستبعد، مع تحصينات أمنية على الخادم.",
-    "summaryEn":  "Egg sales from the egg store now count in layer and breeder cycle revenue and net profit, alongside spent bird sales, with server security hardening.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.53.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.53.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.53.0/Reesh_setup.exe",
+    "windowsSha256":  "5d41fd251dd39a8f8428962a3428a1ca2957ad4f51e6ecb42a85cfdc95652b0a",
+    "androidSha256":  "3ae30462e8a10084683f989213f38956946c2a289a8577895cb7a6805d66cbc8",
+    "title":  "منظومة ريش v2.53.0 — مطلوب منك ولوحة تحكم أوضح",
+    "titleEn":  "Reesh ERP v2.53.0 — Needs Your Action and a Clearer Dashboard",
+    "summary":  "صندوق «مطلوب منك» يجمع كل ما ينتظر قرارك، ولوحة تحكم في مجموعات بأعداد على الأزرار، وخلاصة الربح أعلى شاشة البيع، وقراءة أريح على الكمبيوتر.",
+    "summaryEn":  "A Needs-your-action box with everything awaiting your decision, a grouped dashboard with count badges, a profit summary at the top of the sales screen, and easier reading on desktop.",
     "highlights":  [
-                       "مبيعات البيض في الإيراد وصافي الربح",
-                       "البيض المباع وقيمته في ملخص الدورة وتقرير التصفية",
-                       "تحصينات أمنية على الخادم"
+                       "مطلوب منك: الأدوية والنقل والعهد والأيام الفائتة وتسويات العلف في مكان واحد",
+                       "لوحة التحكم في مجموعات، والرقم الأحمر على الزر عدد ما ينتظرك",
+                       "خلاصة صافي الربح وتكلفة الكيلو أعلى شاشة البيع"
                    ],
     "highlightsEn":  [
-                         "Egg sales in revenue and net profit",
-                         "Eggs sold and their value in the cycle summary and settlement report",
-                         "Server security hardening"
+                         "Needs your action: medicines, transfers, custody, missed days and feed adjustments in one place",
+                         "A grouped dashboard with red count badges",
+                         "Net profit and cost per kg summarized at the top of the sales screen"
                      ],
     "changelog":  [
                       {
-                          "category":  "البياض والأمهات",
-                          "categoryEn":  "Layers and breeders",
+                          "category":  "الواجهة",
+                          "categoryEn":  "Interface",
                           "items":  [
-                                        "الإيراد = مبيعات البيض + بيع الدجاج المستبعد",
-                                        "تحويل بيض التفريخ للمعمل والمطبخ والتالف لا تُحسب إيراداً"
+                                        "على الكمبيوتر يُعرض المحتوى في عمود مريح للقراءة",
+                                        "شكل موحّد لرؤوس كل الشاشات"
                                     ],
                           "itemsEn":  [
-                                          "Revenue = egg sales + spent bird sales",
-                                          "Hatchery transfers, kitchen use and damaged eggs are not revenue"
-                                      ]
-                      },
-                      {
-                          "category":  "الأمان",
-                          "categoryEn":  "Security",
-                          "items":  [
-                                        "إغلاق دوال إدارية قديمة، وسحب صلاحيات الكتابة من الزائر غير المسجَّل"
-                                    ],
-                          "itemsEn":  [
-                                          "Legacy admin functions closed, and write grants removed from signed-out visitors"
+                                          "On desktop, content sits in a comfortable reading column",
+                                          "One header style across all screens"
                                       ]
                       }
                   ],
