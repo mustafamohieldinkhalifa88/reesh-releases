@@ -1,38 +1,48 @@
 {
-    "version":  "2.51.0",
-    "build":  79,
+    "version":  "2.52.0",
+    "build":  80,
     "releaseDate":  "2026-12-01",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.51.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.51.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.51.0/Reesh_setup.exe",
-    "windowsSha256":  "90789ea181072f3f21458ac959080cfa4031562ca0775fa68822e3b7cb6774bd",
-    "androidSha256":  "777ca79a5dce25ee618b95ae6ee773b4e1cdcb25d0b3b574aae29a61844ff012",
-    "title":  "منظومة ريش v2.51.0 — تقييم البياض والأمهات بجدول السلالة",
-    "titleEn":  "Reesh ERP v2.51.0 — Layer and Breeder Rating Against the Breed Standard",
-    "summary":  "ملخص إغلاق البياض والأمهات يقارن البيض لكل دجاجة وكتلة البيض ونسبة الفقس والخصوبة بجدول السلالة لنفس الأيام، بتقييم ممتاز / جيد / ضعيف.",
-    "summaryEn":  "The layer and breeder closing summary compares eggs per hen, egg mass, hatch % and fertility with the breed standard over the same days, rated excellent, good or weak.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.52.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.52.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.52.0/Reesh_setup.exe",
+    "windowsSha256":  "e5e6df3023dca15aeda67dda286e6bd3d23c793fea0877db8356bdefa0bafec7",
+    "androidSha256":  "ea81c5ba8894fe065f3968627fd682157946c83c81cbdafae7660f2b675044ab",
+    "title":  "منظومة ريش v2.52.0 — إيراد البيض في ربح البياض والأمهات",
+    "titleEn":  "Reesh ERP v2.52.0 — Egg Sales in Layer and Breeder Profit",
+    "summary":  "مبيعات البيض من مخزن البيض تدخل في إيراد دورة البياض والأمهات وصافي ربحها مع بيع الدجاج المستبعد، مع تحصينات أمنية على الخادم.",
+    "summaryEn":  "Egg sales from the egg store now count in layer and breeder cycle revenue and net profit, alongside spent bird sales, with server security hardening.",
     "highlights":  [
-                       "البياض: البيض وكتلة البيض لكل دجاجة مقابل القياسي",
-                       "الأمهات: البيض لكل أم ونسبة الفقس والخصوبة مقابل القياسي",
-                       "التقييم في الشاشة وفي تقرير التصفية PDF"
+                       "مبيعات البيض في الإيراد وصافي الربح",
+                       "البيض المباع وقيمته في ملخص الدورة وتقرير التصفية",
+                       "تحصينات أمنية على الخادم"
                    ],
     "highlightsEn":  [
-                         "Layers: eggs and egg mass per hen against the standard",
-                         "Breeders: eggs per hen, hatch % and fertility against the standard",
-                         "The rating on screen and in the settlement PDF"
+                         "Egg sales in revenue and net profit",
+                         "Eggs sold and their value in the cycle summary and settlement report",
+                         "Server security hardening"
                      ],
     "changelog":  [
                       {
                           "category":  "البياض والأمهات",
                           "categoryEn":  "Layers and breeders",
                           "items":  [
-                                        "القياسي على أيام التقارير نفسها، ومعدَّل بالنافق القياسي عند كل عمر",
-                                        "الفقس والخصوبة بقياسي عمر القطيع يوم رص كل دفعة"
+                                        "الإيراد = مبيعات البيض + بيع الدجاج المستبعد",
+                                        "تحويل بيض التفريخ للمعمل والمطبخ والتالف لا تُحسب إيراداً"
                                     ],
                           "itemsEn":  [
-                                          "The standard over the same report days, adjusted for standard mortality at each age",
-                                          "Hatch and fertility against the standard at the flock age on each set day"
+                                          "Revenue = egg sales + spent bird sales",
+                                          "Hatchery transfers, kitchen use and damaged eggs are not revenue"
+                                      ]
+                      },
+                      {
+                          "category":  "الأمان",
+                          "categoryEn":  "Security",
+                          "items":  [
+                                        "إغلاق دوال إدارية قديمة، وسحب صلاحيات الكتابة من الزائر غير المسجَّل"
+                                    ],
+                          "itemsEn":  [
+                                          "Legacy admin functions closed, and write grants removed from signed-out visitors"
                                       ]
                       }
                   ],
