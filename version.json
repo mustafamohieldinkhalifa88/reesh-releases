@@ -1,38 +1,42 @@
 {
-    "version":  "2.57.0",
-    "build":  85,
+    "version":  "2.58.0",
+    "build":  86,
     "releaseDate":  "2026-12-03",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.57.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.57.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.57.0/Reesh_setup.exe",
-    "windowsSha256":  "122f879afde6ae83464bb526d1705c85f5267743781c2d5bb16e6383ee6bccb4",
-    "androidSha256":  "fd66569a50572d6e69733a824931dd701bdad6e277de3429ec09625d58d3253f",
-    "title":  "منظومة ريش v2.57.0 — أرشيف الدورات حسب المزرعة وإعادة فتح الدورات المغلقة بالخطأ",
-    "titleEn":  "Reesh ERP v2.57.0 — Farm-Organized Cycle Archive \u0026 Reopen Closed Cycles",
-    "summary":  "إعادة تنظيم شاشة أرشيف الدورات لتعرض جميع مزارع الشركة وتحت كل مزرعة دوراتها المؤرشفة، مع إتاحة إعادة فتح آخر دورة أُغلقت بالخطأ لصاحب الشركة والطبيب المشرف بضوابط أمان وسجل تدقيق.",
-    "summaryEn":  "Cycle Archive now organizes all company farms with their archived cycles underneath, plus a secure Reopen Cycle option for Company Owners and Supervising Vets with audit logging.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.58.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.58.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.58.0/Reesh_setup.exe",
+    "windowsSha256":  "db518c598c22ad6ae155d123caed0dfd7a27cf08e877ab4cebd5a84b736ea291",
+    "androidSha256":  "199985c875ba633a24436fabcf0423269014c9a093854bf305551fbdb5048f9b",
+    "title":  "منظومة ريش v2.58.0 — التسكين على يومين والوارد التراكمي بالطن",
+    "titleEn":  "Reesh ERP v2.58.0 — 2-Day Staggered Placement \u0026 Cumulative Incoming Totals",
+    "summary":  "إتاحة تسكين عنابر الدورة على يومين مع عمر مستقل لكل عنبر يبدأ من 0 يوم التسكين، وفصل وارد اليوم عن إجمالي الوارد خلال الدورة للعلف (بالطن افتراضياً) والسولار والنشارة في الإدخال والعرض والـ PDF.",
+    "summaryEn":  "Added 2-day staggered barn placement starting at age 0 on placement day, plus separate Today Incoming and Total Cycle Incoming boxes for feed (in tons), diesel (liters), and sawdust (bags) across input, view, and PDF.",
     "highlights":  [
-                       "تنظيم «أرشيف الدورات» حسب كل مزارع الشركة مع إظهار دورات كل مزرعة أسفلها أو تنبيه واضح عند عدم وجود دورات مؤرشفة",
-                       "إمكانية «إعادة فتح الدورة (أُغلقت بالخطأ)» لصاحب الشركة والطبيب المشرف على آخر دورة مع تسجيل السبب في سجل التدقيق",
-                       "تواصل تحسينات تصنيف التقارير حسب المزرعة والدورة ووضوح بطاقات المزارع"
+                       "تسكين العنابر على يومين عند فتح الدورة مع إظهار «لم يُسكَّن بعد» للعنابر المؤجلة لليوم الثاني وعمر مستقل لكل عنبر يبدأ من 0",
+                       "إدخال وعرض العلف الوارد بالطن افتراضياً مع مربع «إجمالي العلف الوارد خلال الدورة (طن)» المحسوب تلقائياً",
+                       "تطبيق مربعي «وارد اليوم» و«إجمالي الوارد خلال الدورة» على العلف والسولار والنشارة مع عمود العمر لكل عنبر في الـ PDF"
                    ],
     "highlightsEn":  [
-                         "Cycle Archive grouped under every company farm with a clear notice for farms without archived cycles",
-                         "Reopen Cycle action for Company Owners and Supervising Vets on the latest closed cycle with mandatory reason \u0026 audit trail",
-                         "Builds on farm/cycle grouped reports and clearer farm management cards"
+                         "2-day staggered barn placement with \u0027Not placed yet\u0027 status on Day 1 and independent per-barn ages starting at 0",
+                         "Feed incoming recorded and displayed in tons by default with automatic Total Cycle Feed Incoming (tons) and kg stock balance",
+                         "Today Incoming + Total Cycle Incoming for feed, diesel, and sawdust across input, view, and PDF reports"
                      ],
     "changelog":  [
                       {
-                          "category":  "أرشيف الدورات والتحكم",
-                          "categoryEn":  "Cycle Archive \u0026 Controls",
+                          "category":  "التسكين والتقرير اليومي",
+                          "categoryEn":  "Placement \u0026 Daily Reports",
                           "items":  [
-                                        "عرض كل مزارع الشركة كعناوين رئيسية في «أرشيف الدورات» مع إمكانية الطيّ والفتح وعرض تنبيه واضح للمزارع التي بلا دورات مؤرشفة",
-                                        "إضافة زر «إعادة فتح الدورة» لصاحب الشركة والطبيب المشرف لآخر دورة منتهية في مزرعة غير مؤرشفة بلا دورة مفتوحة، مع مسح بيانات الإغلاق وتسجيل السبب في سجل التدقيق"
+                                        "إضافة خيار «تسكين العنابر على يومين» في شاشة فتح الدورة مع بدء العمر من 0 يوم التسكين",
+                                        "إظهار حالة «لم يُسكَّن بعد» للعنابر غير المسكّنة بعد، وفتحها تلقائياً في يوم تسكينها بعمر 0 دون تراكمي سابق",
+                                        "فصل «العلف الوارد اليوم (طن)» عن «إجمالي العلف الوارد خلال الدورة (طن)» مع بقاء رصيد العلف محسوباً بدقة بالكيلو جرام",
+                                        "تطبيق نفس الفصل التراكمي على السولار (لتر) والنشارة (شكارة) وتحديث جداول الـ PDF اليومي والمجمع بعمود العمر لكل عنبر"
                                     ],
                           "itemsEn":  [
-                                          "List every company farm as a collapsible section in Cycle Archive with an explicit empty-archive notice",
-                                          "Added Reopen Cycle for Company Owners and Supervising Vets on the latest closed cycle (when no active or newer cycle exists), clearing closing balances and logging to audit_log"
+                                          "Added 2-day staggered barn placement option in Create Cycle starting at age 0 on placement day",
+                                          "Unplaced barns display \u0027Not placed yet\u0027 on Day 1 and open automatically on Day 2 at age 0 with zero prior cumulative",
+                                          "Split Feed Incoming Today (tons) and Total Cycle Feed Incoming (tons) while keeping stock balance accurately in kg",
+                                          "Applied Today + Total Cycle Incoming to diesel (L) and sawdust (bags), and added per-barn Age column to PDF reports"
                                       ]
                       }
                   ],
