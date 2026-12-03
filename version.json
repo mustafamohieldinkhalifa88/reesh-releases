@@ -1,54 +1,36 @@
 {
-    "version":  "2.54.0",
-    "build":  82,
+    "version":  "2.55.0",
+    "build":  83,
     "releaseDate":  "2026-12-03",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.54.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.54.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.54.0/Reesh_setup.exe",
-    "windowsSha256":  "0280dec04b2da278a28e8fbfaaf229e666c1e974217cfb942f13889d4f4e1ebc",
-    "androidSha256":  "04a607f2d986c797466413d6da96db222d2c53e0cce3cb8f408dffaa00f222fb",
-    "title":  "منظومة ريش v2.54.0 — نظام التصفيات وإنهاء الخدمة وإحكام التواريخ",
-    "titleEn":  "Reesh ERP v2.54.0 — Staff Settlements, Offboarding \u0026 Strict Date Guards",
-    "summary":  "نظام متكامل للتصفيات النهائية وإنهاء الخدمة وإعادة العمل للعمال والموظفين مع مخالصة PDF وفحص العهد المفتوحة، وإحكام منع تسجيل تواريخ مستقبلية في التقارير والحضور.",
-    "summaryEn":  "Complete staff \u0026 worker offboarding, final settlements, payment tracking, clearance PDF, and rehire support, plus strict server-time guards against future dates in daily reports and attendance.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.55.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.55.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.55.0/Reesh_setup.exe",
+    "windowsSha256":  "ab9d59472769d9922d5bcff38c847d6e9d1c7984d2e939f746ab71945640ade5",
+    "androidSha256":  "3a4c0dd5d7b1832cfba6a777e7588b53256d7a8a5087af040263efbb57eb9fbe",
+    "title":  "منظومة ريش v2.55.0 — أرشيف الدورات وسجل التقارير للطبيب المشرف",
+    "titleEn":  "Reesh ERP v2.55.0 — Cycle Archive \u0026 Report History for Supervising Vets",
+    "summary":  "إتاحة أرشيف الدورات وسجل التقارير مباشرة في لوحة تحكم الطبيب المشرف، إلى جانب نظام التصفيات وإنهاء الخدمة وإحكام التواريخ.",
+    "summaryEn":  "Direct access to Cycle Archive and Report History from the Supervising Vet dashboard, alongside staff settlements and strict date guards.",
     "highlights":  [
-                       "إنهاء خدمة وتصفية نهائية للعمال والمهندسين والأطباء بخطوتين أو خطوة واحدة مع إمكانية إعادة العمل",
-                       "حساب تلقائي للمستحقات وفحص العهد المفتوحة وتتبع الدفعات وطباعة مخالصة PDF بشعار الشركة",
-                       "إحكام منع تسجيل تواريخ مستقبلية في التقارير اليومية ويوميات الحضور بالاعتماد على وقت الخادم"
+                       "إضافة زر «أرشيف الدورات» و«سجل التقارير» مباشرة في لوحة تحكم الطبيب المشرف",
+                       "إمكانية استعراض الدورات المنتهية وفتح «البيع وتصفية الدورة» وطباعة التقرير المجمع PDF للطبيب المشرف",
+                       "مواصلة تحسينات نظام التصفيات وإنهاء الخدمة وإحكام منع التواريخ المستقبلية"
                    ],
     "highlightsEn":  [
-                         "Two-step or one-step offboarding and final settlements for workers, engineers, and vets with rehire support",
-                         "Automatic dues calculation, open custody warnings, payment tracking, and branded PDF clearance receipts",
-                         "Strict server-time protection preventing future dates across daily reports and attendance logs"
+                         "Added Cycle Archive and Report History buttons directly to the Supervising Vet dashboard",
+                         "Supervising vets can review closed cycles, open Sales \u0026 Settlement, and print consolidated PDFs",
+                         "Includes staff settlements, clearance PDFs, and strict server-time future-date guards"
                      ],
     "changelog":  [
                       {
-                          "category":  "الموارد البشرية والتصفيات",
-                          "categoryEn":  "HR \u0026 Settlements",
+                          "category":  "لوحة التحكم والصلاحيات",
+                          "categoryEn":  "Dashboard \u0026 Permissions",
                           "items":  [
-                                        "شاشة «التصفيات وإنهاء الخدمة» لحساب المستحقات (أجر يومي للعمال، راتب شهري ÷ 30 للموظفين) مع الإضافات والخصومات",
-                                        "تسجيل دفعات السداد الكلي أو الجزئي وطباعة مستند مخالصة نهائية PDF",
-                                        "خيار «إعادة للعمل» مع توقف احتساب التكلفة تلقائياً خلال فترة الترك",
-                                        "ربط التصفيات المعلّقة بصندوق «مطلوب منك» وبنظام النسخ الاحتياطي"
+                                        "إظهار زر «أرشيف الدورات» و«سجل التقارير» للطبيب المشرف في قسم «المزارع والإنتاج» إلى جانب صاحب الشركة ومدير الحسابات"
                                     ],
                           "itemsEn":  [
-                                          "Staff Settlements screen with automatic daily/monthly÷30 dues calculation and manual adjustments",
-                                          "Partial or full payment tracking and branded PDF clearance receipts",
-                                          "Rehire option with automatic gap exclusion from cycle staff costs",
-                                          "Pending settlements integrated into Needs Your Action and local backups"
-                                      ]
-                      },
-                      {
-                          "category":  "الدقة والرقابة",
-                          "categoryEn":  "Accuracy \u0026 Controls",
-                          "items":  [
-                                        "منع تسجيل أي تاريخ مستقبلي في التقارير اليومية وكشوف حضور العمال والمهندسين والأطباء على مستوى التطبيق والخادم",
-                                        "تحسين دقة كشوف الرواتب والحضور بتصفية السجلات المحذوفة وربطها بالشركة النشطة"
-                                    ],
-                          "itemsEn":  [
-                                          "Prevent future-date entries in daily reports and attendance across both app and database",
-                                          "Improved salary and attendance lists to filter deleted rows and respect active company scope"
+                                          "Display Cycle Archive and Report History buttons for Supervising Vets in Farms \u0026 Production alongside Company Owners and Account Managers"
                                       ]
                       }
                   ],
