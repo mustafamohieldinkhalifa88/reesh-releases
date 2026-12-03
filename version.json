@@ -1,40 +1,38 @@
 {
-    "version":  "2.56.0",
-    "build":  84,
+    "version":  "2.57.0",
+    "build":  85,
     "releaseDate":  "2026-12-03",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.56.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.56.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.56.0/Reesh_setup.exe",
-    "windowsSha256":  "aff2397dfdc9a241d8327d0cdca66c7b0628b162b89969e5c1c1a7c7056faaf2",
-    "androidSha256":  "13420577727da852b59a9279118f563aaf13029209d4cf5581d2afbc7023706c",
-    "title":  "منظومة ريش v2.56.0 — تصنيف التقارير حسب المزرعة والدورة وتحسين عرض المزارع",
-    "titleEn":  "Reesh ERP v2.56.0 — Farm \u0026 Cycle Grouped Reports and Clearer Farm Cards",
-    "summary":  "تطوير شاشة التقارير لتصنيف وتجميع التقارير تلقائياً حسب المزرعة والدورة مع فلاتر وتصدير PDF مباشر لكل دورة، وإصلاح عرض اسم المزرعة كاملاً في شاشة إدارة المزارع.",
-    "summaryEn":  "Reports are now automatically grouped by farm and cycle with farm/cycle filters and direct per-cycle PDF export, plus clearer full-width farm names in Farm Management.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.57.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.57.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.57.0/Reesh_setup.exe",
+    "windowsSha256":  "122f879afde6ae83464bb526d1705c85f5267743781c2d5bb16e6383ee6bccb4",
+    "androidSha256":  "fd66569a50572d6e69733a824931dd701bdad6e277de3429ec09625d58d3253f",
+    "title":  "منظومة ريش v2.57.0 — أرشيف الدورات حسب المزرعة وإعادة فتح الدورات المغلقة بالخطأ",
+    "titleEn":  "Reesh ERP v2.57.0 — Farm-Organized Cycle Archive \u0026 Reopen Closed Cycles",
+    "summary":  "إعادة تنظيم شاشة أرشيف الدورات لتعرض جميع مزارع الشركة وتحت كل مزرعة دوراتها المؤرشفة، مع إتاحة إعادة فتح آخر دورة أُغلقت بالخطأ لصاحب الشركة والطبيب المشرف بضوابط أمان وسجل تدقيق.",
+    "summaryEn":  "Cycle Archive now organizes all company farms with their archived cycles underneath, plus a secure Reopen Cycle option for Company Owners and Supervising Vets with audit logging.",
     "highlights":  [
-                       "تجميع تقارير القائمة الجانبية تلقائياً تحت عناوين واضحة لكل مزرعة ودورة (المفتوحة أولاً ثم المنتهية)",
-                       "فلاتر ذكية لاختيار المزرعة والدورة وحالة الدورة مع بحث بالاسم والتاريخ ورقم الدورة، وتصدير PDF مباشر لكل دورة",
-                       "عرض اسم المزرعة كاملاً بوضوح في بطاقات شاشة إدارة المزارع على الويب والكمبيوتر والهاتف"
+                       "تنظيم «أرشيف الدورات» حسب كل مزارع الشركة مع إظهار دورات كل مزرعة أسفلها أو تنبيه واضح عند عدم وجود دورات مؤرشفة",
+                       "إمكانية «إعادة فتح الدورة (أُغلقت بالخطأ)» لصاحب الشركة والطبيب المشرف على آخر دورة مع تسجيل السبب في سجل التدقيق",
+                       "تواصل تحسينات تصنيف التقارير حسب المزرعة والدورة ووضوح بطاقات المزارع"
                    ],
     "highlightsEn":  [
-                         "Sidebar reports automatically grouped under clear Farm \u0026 Cycle headers (active cycles first)",
-                         "Smart farm, cycle, and status filters with farm/date/cycle search and one-tap PDF export per cycle",
-                         "Full farm names clearly displayed on their own line in Farm Management cards"
+                         "Cycle Archive grouped under every company farm with a clear notice for farms without archived cycles",
+                         "Reopen Cycle action for Company Owners and Supervising Vets on the latest closed cycle with mandatory reason \u0026 audit trail",
+                         "Builds on farm/cycle grouped reports and clearer farm management cards"
                      ],
     "changelog":  [
                       {
-                          "category":  "التقارير والواجهة",
-                          "categoryEn":  "Reports \u0026 Interface",
+                          "category":  "أرشيف الدورات والتحكم",
+                          "categoryEn":  "Cycle Archive \u0026 Controls",
                           "items":  [
-                                        "تصنيف وتجميع التقارير اليومية حسب المزرعة والدورة مع إمكانية الطيّ والفتح وزر تصدير PDF مباشر لكل دورة",
-                                        "إضافة قوائم اختيار المزرعة والدورة وتصفية الدورات المفتوحة/المنتهية وتوسيع البحث ليشمل اسم المزرعة والسلالة",
-                                        "فصل اسم المزرعة في سطر مستقل وتوسيع بطاقة المزرعة في شاشة إدارة المزارع لمنع اقتصاص الاسم"
+                                        "عرض كل مزارع الشركة كعناوين رئيسية في «أرشيف الدورات» مع إمكانية الطيّ والفتح وعرض تنبيه واضح للمزارع التي بلا دورات مؤرشفة",
+                                        "إضافة زر «إعادة فتح الدورة» لصاحب الشركة والطبيب المشرف لآخر دورة منتهية في مزرعة غير مؤرشفة بلا دورة مفتوحة، مع مسح بيانات الإغلاق وتسجيل السبب في سجل التدقيق"
                                     ],
                           "itemsEn":  [
-                                          "Group daily reports by farm and cycle with collapsible headers and direct per-cycle PDF export",
-                                          "Added farm \u0026 cycle dropdowns, active/closed cycle filters, and search by farm name, breed, or date",
-                                          "Dedicated full-width title line for farm names and wider cards in Farm Management"
+                                          "List every company farm as a collapsible section in Cycle Archive with an explicit empty-archive notice",
+                                          "Added Reopen Cycle for Company Owners and Supervising Vets on the latest closed cycle (when no active or newer cycle exists), clearing closing balances and logging to audit_log"
                                       ]
                       }
                   ],
