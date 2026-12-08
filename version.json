@@ -1,42 +1,42 @@
 {
-    "version":  "2.60.0",
-    "build":  88,
+    "version":  "2.61.0",
+    "build":  89,
     "releaseDate":  "2026-12-08",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.60.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.60.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.60.0/Reesh_setup.exe",
-    "windowsSha256":  "700cb009f188051bb0fc13eea1aa95a7f7400e98224633f111d1ad5835e880de",
-    "androidSha256":  "73696e599934e62b92088f46fbb123ec23624c329b55b9c4061a84739abe169e",
-    "title":  "منظومة ريش v2.60.0 — متوسط وزن العينة لكل عنبر ومقارنة أداء العنابر",
-    "titleEn":  "Reesh ERP v2.60.0 — Per-Barn Sample Weight \u0026 Performance Comparison",
-    "summary":  "تطوير تسجيل متوسط وزن العينة ليكون لكل عنبر على حدة في التقرير اليومي والـ PDF، مع حساب متوسط وزن المزرعة تلقائياً بالمتوسط المرجّح بعدد الطيور الحية، وإضافة جدول ومنحنى مقارنة أوزان ومعامل تحويل العنابر في كارت الأداء.",
-    "summaryEn":  "Upgraded sample weight tracking to per-barn entry across daily reports and PDFs, with automatic live-bird weighted farm average calculation and a new per-barn weight \u0026 FCR comparison table and progression chart in the Performance Card.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.61.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.61.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.61.0/Reesh_setup.exe",
+    "windowsSha256":  "a75a5ef0d9b7ffea85b38c45e3148f1195b8725265ed3c6fa065841d0e39287c",
+    "androidSha256":  "d0b58e7f48f99230e3819d04d429897b51f9914122fa8cb7bce9430d0ae32e5f",
+    "title":  "منظومة ريش v2.61.0 — تحسين عرض واجهة الموبايل ومنع قصّ النصوص",
+    "titleEn":  "Reesh ERP v2.61.0 — Mobile UI Layout \u0026 Text Wrapping Fix",
+    "summary":  "إصلاح قصّ الجُمل والعناوين في شاشة الإعدادات وشريط العنوان العلوي على الهواتف، مع تخطيط متجاوب لبطاقة شعار الشركة وحالة التخزين السحابي وشريط التحديث ونافذة عن التطبيق.",
+    "summaryEn":  "Fixed clipped text and truncated headers on mobile screens across the top app bar and Settings screen, with responsive card layouts for company branding, cloud storage status, update banner, and the About dialog.",
     "highlights":  [
-                       "إدخال وعرض متوسط وزن العينة (جم) لكل عنبر مستقل داخل التقرير اليومي وملفات الـ PDF، مع بقاء خانة متوسط وزن المزرعة محسوبة تلقائياً بالمتوسط المرجّح",
-                       "جدول مقارنة العنابر ومنحنى تطور أوزانها داخل كارت الأداء (الوزن الفعلي مقابل القياسي لعمر كل عنبر الفعلي + الانحراف + FCR العنبر)",
-                       "عرض أعمار العنابر مجمّعة في ترويسة التقرير اليومي والـ PDF عند التسكين على يومين، مع استقلالية تامة عن حسابات تقرير البيع"
+                       "توسيع مساحة العنوان واسم المستخدم في شريط العنوان العلوي على الموبايل عبر أزرار أكثر تناسقاً",
+                       "إصلاح التفاف العناوين الطويلة وحالة سحابة Cloudflare R2 وبطاقة شعار الشركة في شاشة الإعدادات على الهواتف",
+                       "تجاوب كامل لشريط تنبيه التحديث ونافذة «عن التطبيق» بدون أي قصّ للنصوص على الشاشات الصغيرة"
                    ],
     "highlightsEn":  [
-                         "Per-barn sample average weight (g) in Daily Reports and PDFs, with an automatic live-bird weighted farm average",
-                         "Per-Barn Weight \u0026 FCR Comparison table and multi-barn progression chart in the Performance Card (evaluated at each barn\u0027s actual age)",
-                         "Grouped barn ages header in Daily Reports and PDFs for 2-day staggered placement, fully independent of sales settlement weights"
+                         "Expanded mobile top AppBar title and user name space with sleeker compact action buttons",
+                         "Fixed text wrapping for long section titles, Cloudflare R2 status, and responsive company logo card in Settings on phones",
+                         "Improved mobile responsiveness for the update banner and About dialog to prevent text clipping"
                      ],
     "changelog":  [
                       {
-                          "category":  "متابعة الأوزان وكارت الأداء",
-                          "categoryEn":  "Per-Barn Weights \u0026 Performance Card",
+                          "category":  "واجهة المستخدم (الموبايل)",
+                          "categoryEn":  "Mobile UI Improvements",
                           "items":  [
-                                        "نقل إدخال متوسط وزن العينة (بالجرام) إلى صف كل عنبر داخل التقرير اليومي مع منع الأوزان غير المنطقية وحفظه في ملفات الـ PDF اليومي والمجمّع",
-                                        "تحويل خانة متوسط الوزن العام للمزرعة للقراءة فقط ومحسوبة تلقائياً بالمتوسط المرجّح بعدد الطيور الحية في العنابر الموزونة، مع الحفاظ على التقارير القديمة",
-                                        "إضافة جدول مقارنة العنابر (العمر الفعلي، آخر وزن، القياسي للسلالة، الانحراف %، ومعامل التحويل FCR لكل عنبر) ومنحنى أوزان العنابر داخل كارت الأداء",
-                                        "عرض أعمار كل مجموعة عنابر بوضوح في ترويسة التقرير اليومي والـ PDF عند استخدام التسكين على يومين"
+                                        "ضبط أحجام ومسافات أيقونات الشريط العلوي وتقليل الهوامش الجانبية لمنع قصّ اسم الشاشة والمستخدم على الهواتف",
+                                        "إضافة التفاف تلقائي لعنوان قسم الهوية البصرية وحالة اتصال سحابة Cloudflare R2 في صفحة الإعدادات",
+                                        "تحويل بطاقة شعار الشركة في الإعدادات إلى تخطيط عمودي أنيق على الشاشات الضيقة لعرض النصوص بعرض كامل",
+                                        "تحسين التفاف عناصر شريط تنبيه التحديث ونافذة «عن التطبيق» لتناسب الشاشات الصغيرة"
                                     ],
                           "itemsEn":  [
-                                          "Moved sample average weight (g) input to each individual barn row in Daily Reports and PDFs with plausibility validation",
-                                          "Made farm-level average weight read-only and automatically weighted by live bird count across weighed barns while preserving legacy reports",
-                                          "Added Per-Barn Weight \u0026 FCR Comparison table and multi-barn weight progression chart in the Performance Card",
-                                          "Displayed grouped barn ages in the Daily Report and PDF header when barns are placed across two days"
+                                          "Compacted mobile AppBar action buttons and title spacing so page titles and user names display cleanly",
+                                          "Added proper text wrapping to the Company Brand header and Cloudflare R2 connection status in Settings",
+                                          "Made the Company Brand card stack cleanly on narrow mobile screens for full-width text legibility",
+                                          "Improved responsive wrapping in the update banner and About dialog on small screens"
                                       ]
                       }
                   ],
