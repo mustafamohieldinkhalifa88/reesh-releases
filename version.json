@@ -1,42 +1,54 @@
 {
-    "version":  "2.62.0",
-    "build":  90,
-    "releaseDate":  "2026-12-09",
+    "version":  "2.63.0",
+    "build":  91,
+    "releaseDate":  "2026-12-12",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.62.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.62.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.62.0/Reesh_setup.exe",
-    "windowsSha256":  "ccf974a5e35d076f73de4400cb0292cdb9138c15021b10ce3e0e14f10efc08eb",
-    "androidSha256":  "1fed6728d96dd8b3319200bf39bb27230b4950de9468391407ab6565ec180ae1",
-    "title":  "منظومة ريش v2.62.0 — تحديد تاريخ إغلاق الدورة وإصلاح حفظ الحضور",
-    "titleEn":  "Reesh ERP v2.62.0 — Custom Cycle Closing Date \u0026 Attendance Fix",
-    "summary":  "إضافة إمكانية تحديد تاريخ إغلاق الدورة للدورات المفتوحة التواريخ والسوبر أدمن مع اقتراح تلقائي من أحدث تقرير يومي أو دفعة بيع لضبط مدة الدورة وتكلفة الرواتب، واعتماد توقيت الخادم الموثوق عند الإغلاق، مع إصلاح حارس حفظ يوميات الحضور.",
-    "summaryEn":  "Added custom cycle closing date selection for unrestricted/historical cycles and Super Admin (auto-suggested from the latest report or sale batch for accurate duration and salary costs), trusted server date on cycle close, and fixed the attendance save guard.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.63.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.63.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.63.0/Reesh_setup.exe",
+    "windowsSha256":  "9bffe49f0ef3f81182fce827094df3525dbef52096fb67313bf5b15cda36cac8",
+    "androidSha256":  "787bb56fdd20abe07c4e124a0d145fb961717306d6250ab3e9574ccacf507613",
+    "title":  "منظومة ريش v2.63.0 — اعتماد الهوية الرسمية لفريق التطوير وتحسينات العرض",
+    "titleEn":  "Reesh ERP v2.63.0 — Official Developer Identity \u0026 Mobile UI Polish",
+    "summary":  "اعتماد الهوية البصرية والشعار الرسمي لفريق التطوير (MK Software \u0026 App Development) داخل التطبيق ومثبّت الويندوز وشاشة تحميل الويب وكافة التقارير المصدّرة (PDF) ودليل المستخدم وبطاقة الأسعار والموقع الترويجي، مع تحسين موضع زر تبديل اللغة على شاشات الهواتف.",
+    "summaryEn":  "Integrated the official developer branding (MK Software \u0026 App Development) across the app screens, Windows installer publisher metadata, web loading card, all exported operational PDFs, User Guide, Pricing Card, and promotional site, alongside mobile language switcher layout refinements.",
     "highlights":  [
-                       "تحديد تاريخ إغلاق الدورة في نافذة «إنهاء الدورة» للدورات المفتوحة التواريخ والسوبر أدمن مع اقتراح تلقائي من آخر تقرير يومي أو دفعة بيع",
-                       "حماية تلقائية تمنع اختيار تاريخ إغلاق يسبق بداية الدورة أو آخر نشاط فعلي، واعتماد توقيت الخادم الموثوق للدورات العادية",
-                       "إصلاح خطأ حفظ يوميات حضور العمال والمهندسين والأطباء وطلبات الأيام الفائتة على قاعدة البيانات (المرحلة 45)"
+                       "إبراز شعار واسم فريق التطوير (MK Software \u0026 App Development) في شاشة الدخول والترحيب ونافذة «حول المنظومة» ومثبّت الويندوز",
+                       "تضمين تذييل وهوية فريق التطوير في كافة تقارير PDF التشغيلية ودليل المستخدم v2.63.0 وبطاقة الأسعار والبروشور التعريفي",
+                       "تحسين موضع زر تبديل اللغة العائم على شاشات الهواتف وتحديث شاشة تحميل الويب وصفحة الخصوصية"
                    ],
     "highlightsEn":  [
-                         "Custom cycle closing date picker in End Cycle for unrestricted cycles and Super Admin, auto-suggested from the latest report or sale",
-                         "Validation preventing closing dates before cycle start or last activity, plus trusted server date for standard cycle closing",
-                         "Fixed database future-date trigger error affecting worker, engineer, and vet attendance saving and missing-report requests (Phase 45)"
+                         "Added MK Software \u0026 App Development badge to Login, Welcome Trial, About Reesh dialog, and Windows installer metadata",
+                         "Embedded developer signature footer across all exported operational PDFs, User Guide v2.63.0, Pricing Card, and brochure",
+                         "Refined mobile floating language toggle placement to avoid footer overlap and updated web splash card and privacy page"
                      ],
     "changelog":  [
                       {
-                          "category":  "إدارة الدورات والحضور",
-                          "categoryEn":  "Cycles \u0026 Attendance",
+                          "category":  "الهوية البصرية والمستندات الرسمية",
+                          "categoryEn":  "Branding \u0026 Official Documents",
                           "items":  [
-                                        "إضافة مربع اختيار «تاريخ إغلاق الدورة» في نافذة إنهاء الدورة عند فتح التواريخ أو بواسطة السوبر أدمن مع حساب المدة تلقائياً",
-                                        "اقتراح تاريخ الإغلاق تلقائياً من أحدث تقرير يومي أو دفعة بيع في الدورة لضمان دقة مدة الدورة وحسابات الرواتب والتكلفة",
-                                        "اعتماد توقيت الخادم الموثوق (TimeService) لتاريخ الإغلاق في الدورات العادية بدل ساعة الجهاز المحلية",
-                                        "إصلاح دالة guard_no_future_date في قاعدة البيانات (المرحلة 45) لحل خطأ حفظ يوميات حضور العمال والمهندسين والأطباء"
+                                        "إضافة شارة شعار MK Software \u0026 App Development في شاشة تسجيل الدخول، الترحيب التجريبي، نافذة حول التطبيق، وشاشة تحميل الويب",
+                                        "تحديث اسم الناشر في مثبّت الويندوز الرسمي إلى MK Software \u0026 App Development",
+                                        "تضمين شعار وهوية فريق التطوير في تذييل كافة تقارير PDF التشغيلية (اليومي، البيع، الحضور، المرور، الموظفين، الأداء، المهندسين، والعمال)",
+                                        "تحديث دليل المستخدم (v2.63.0)، البروشور التعريفي، بطاقة الأسعار والتعاقد (أسعار ديسمبر 2026)، والموقع الترويجي"
                                     ],
                           "itemsEn":  [
-                                          "Added Cycle Closing Date picker in End Cycle dialog for unrestricted cycles and Super Admin with live duration calculation",
-                                          "Auto-suggested closing date from the latest daily report or sale batch to keep cycle duration and salary costs accurate",
-                                          "Used trusted server time (TimeService) for standard cycle closing dates instead of local device clock",
-                                          "Fixed guard_no_future_date trigger function (Phase 45) resolving attendance save errors across workers, engineers, and vets"
+                                          "Added MK Software \u0026 App Development badge to Login, Welcome Trial, About Reesh dialog, and web splash card",
+                                          "Updated Windows installer publisher metadata to MK Software \u0026 App Development",
+                                          "Embedded developer icon footer across all exported operational PDFs (Daily, Sale, Attendance, Visits, Staff, Performance, Engineers, Workers)",
+                                          "Updated User Guide (v2.63.0), Promotional Brochure, Official Pricing Card (Dec 2026), and website footer/trust strip"
+                                      ]
+                      },
+                      {
+                          "category":  "تجربة المستخدم على الهاتف",
+                          "categoryEn":  "Mobile UX Polish",
+                          "items":  [
+                                        "نقل زر تبديل اللغة العائم لأعلى اليسار على الشاشات الضيقة (\u003c 600px) لضمان وضوح تذييل تسجيل الدخول دون تداخل",
+                                        "تحسين الهوامش السفلية في شاشات الترحيب والدخول على شاشات الهواتف"
+                                    ],
+                          "itemsEn":  [
+                                          "Moved the floating language toggle to top-left on narrow viewports (\u003c 600px) to prevent overlap with login footer",
+                                          "Refined bottom scroll spacing on Welcome and Login screens for mobile viewports"
                                       ]
                       }
                   ],
