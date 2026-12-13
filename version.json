@@ -1,52 +1,50 @@
 {
-    "version":  "2.65.0",
-    "build":  93,
+    "version":  "2.66.0",
+    "build":  94,
     "releaseDate":  "2026-12-14",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.65.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.65.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.65.0/Reesh_setup.exe",
-    "windowsSha256":  "97aefa80de3f727d300f0ccd860d88460aa58153332c595dd8466b7720a16b4e",
-    "androidSha256":  "6dbc328eadba26ef8078cced8b8bcfc07f4df72e5d681f49ccbd050d2a052494",
-    "title":  "منظومة ريش v2.65.0 — الوضع الفاتح «الزمرد النهاري الملكي» مع إبقاء الداكن افتراضياً",
-    "titleEn":  "Reesh ERP v2.65.0 — Royal Emerald Daylight Light Mode",
-    "summary":  "إضافة الوضع الفاتح المتكامل «الزمرد النهاري الملكي» المتناسق مع هوية ريش (خلفية نهارية ناصعة، بطاقات بيضاء بحدود خضراء ناعمة، شريط جانبي وترويسة موبايل زمردي ملكي، ولمسات ذهبية دافئة)، مع بقاء الوضع الداكن افتراضياً وتوفير التبديل الفوري (داكن / فاتح / تلقائي) وحفظ اختيار كل مستخدم.",
-    "summaryEn":  "Introduced the full Royal Emerald Daylight Light Mode tailored to Reesh\u0027s emerald-and-gold identity, keeping Dark Mode as default while adding instant Dark / Light / System switching persisted per user across Desktop, Web, and Android.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.66.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.66.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.66.0/Reesh_setup.exe",
+    "windowsSha256":  "a64d0301c6792e588f0b656d13fc21b325dbfdfc55dc3143680c652efcb8c1ca",
+    "androidSha256":  "abdc005bc36531871874660f841ddeb2b19e46c5594237144a31d7ac14741e9f",
+    "title":  "منظومة ريش v2.66.0 — تحسينات تباين الوضع الفاتح وترويسة الموبايل",
+    "titleEn":  "Reesh ERP v2.66.0 — Light Mode Contrast \u0026 Mobile Header Polish",
+    "summary":  "معالجة كاملة لتباين كافة النصوص والبطاقات والشارات في الوضع الفاتح (مؤشر الالتزام بالبرنامج الوقائي، تنبيهات السحب والعلاجات، الفيتامينات والدورات، والحاسبات الميدانية)، وتحسين ترويسة الموبايل العلوية لمنح العناوين مساحة كاملة وتناسق جرس الإشعارات.",
+    "summaryEn":  "Polished Light Mode contrast across all badges, compliance banners, withdrawal alerts, cycle notices, and field calculators, and refined the mobile Royal Emerald header for wider title space and unified notification bell styling.",
     "highlights":  [
-                       "تصميم الوضع الفاتح «الزمرد النهاري الملكي» عالي التباين (WCAG AAA) لقراءة مريحة تحت أشعة الشمس وفي العمل المكتبي الطويل",
-                       "زر تبديل سريع (الشمس/القمر) في الشريط العلوي والشريط الجانبي وشاشة الدخول، مع خيارات (داكن / فاتح / تلقائي حسب الجهاز) في الإعدادات",
-                       "تكييف كامل لجميع الشاشات والبطاقات ومنتقيات التاريخ والرسوم البيانية وإصلاح تجاوز الشريط السفلي على الشاشات الضيقة"
+                       "تباين حاد وواضح لمؤشر الالتزام بالبرنامج الوقائي، شارات الفيتامينات والعلاجات، وتنبيهات فترة السحب في الوضع الفاتح",
+                       "تحسين ترويسة الموبايل العلوية: دمج جرس الإشعارات مع لون الترويسة الزمردي ونقل تبديل المظهر لقائمة الحساب على الشاشات الضيقة لمنع قص العناوين",
+                       "توحيد درجات الذهبي والتحذيرات النهارية في كافة شاشات الدورات والتقارير وكارت الأداء والحاسبات الميدانية"
                    ],
     "highlightsEn":  [
-                         "High-contrast Royal Emerald Daylight Light Mode (WCAG AAA) designed for both bright outdoor farm use and long desktop sessions",
-                         "Quick Sun/Moon toggle in the top bar, desktop sidebar, and login screen, plus Dark / Light / System selector in Settings",
-                         "Full theme adaptation across all screens, cards, dialogs, date pickers, charts, and narrow-phone bottom bar polish"
+                         "Sharp contrast for Health Protocol compliance cards, vitamin/treatment badges, and withdrawal alerts in Light Mode",
+                         "Refined mobile header: unified notification bell pill with the Royal Emerald bar and moved quick theme toggle into the account menu on narrow screens",
+                         "Unified burnished daylight gold and warning colors across cycles, daily reports, performance card, and field calculators"
                      ],
     "changelog":  [
                       {
-                          "category":  "الوضع الفاتح والهوية المتكيفة",
-                          "categoryEn":  "Royal Emerald Daylight Theme",
+                          "category":  "تحسينات تباين الوضع الفاتح",
+                          "categoryEn":  "Light Mode Contrast Polish",
                           "items":  [
-                                        "إضافة نظام المظهر المتكيف (ThemeProvider) مع بقاء الوضع الداكن افتراضياً وحفظ تفضيل المستخدم محلياً",
-                                        "تطبيق لوحة الزمرد النهاري الملكي: خلفية نهارية ناصعة (#F4F7F5)، بطاقات بيضاء (#FFFFFF)، شريط جانبي وترويسة موبايل زمردي ملكي (#0C3B2E)، وأزرار ذهبية غنية",
-                                        "إضافة أزرار التبديل السريع بين الداكن والفاتح في الشريط العلوي والشريط الجانبي وشاشة الدخول، وقسم «مظهر التطبيق» في الإعدادات"
+                                        "إصلاح تباين عنوان وسطر الإنجاز وشريط التقدم في بطاقة «مؤشر الالتزام بالبرنامج الوقائي» وبطاقات البنود المكتملة",
+                                        "تغميق درجات الذهبي النهاري والفيتامينات واستبدال كافة النصوص الصفراء/الرمادية الفاتحة في التقرير اليومي والدورات والتفريخ والأداء والحاسبات"
                                     ],
                           "itemsEn":  [
-                                          "Added adaptive ThemeProvider keeping Dark Mode default while persisting user preference (Dark / Light / System)",
-                                          "Applied Royal Emerald Daylight palette: crisp daylight canvas (#F4F7F5), pure white cards (#FFFFFF), royal emerald sidebar \u0026 mobile header (#0C3B2E), and warm burnished gold accents",
-                                          "Added quick theme switches in the header, sidebar, and login screen plus an Appearance selector in Settings"
+                                          "Fixed text and progress bar contrast in the Health Protocol compliance banner and completed protocol items",
+                                          "Deepened daylight gold and vitamin greens and replaced faint amber/grey text across daily reports, cycles, hatchery, performance, and calculators"
                                       ]
                       },
                       {
-                          "category":  "جودة العرض والتجاوب عبر المنصات",
-                          "categoryEn":  "Cross-Platform Visual Polish",
+                          "category":  "ترويسة الموبايل العلوية",
+                          "categoryEn":  "Mobile AppBar Refinement",
                           "items":  [
-                                        "مراجعة وتكييف كافة الألوان الثابتة وبطاقات الزجاج ومنتقيات التاريخ ونوافذ التحديث ودليل البدء السريع للعمل بوضوح تام في الوضعين الداكن والفاتح",
-                                        "إصلاح تجاوز طفيف في شريط التنقل السفلي على الهواتف الضيقة (360px) وتحسين تجاوب شاشة تسجيل الدخول"
+                                        "توحيد خلفية جرس الإشعارات مع الترويسة الزمردية الملكية في الوضع الفاتح",
+                                        "إتاحة تبديل المظهر (داكن/فاتح) داخل قائمة الملف الشخصي على الهواتف الضيقة لمنح عنوان الشاشة واسم المستخدم مساحة كاملة"
                                     ],
                           "itemsEn":  [
-                                          "Audited and adapted hardcoded colors, GlassPanel cards, date pickers, update modals, and quick start tour for crisp legibility in both modes",
-                                          "Fixed minor bottom navigation bar overflow on narrow phones (360px) and refined login screen mobile layout"
+                                          "Matched the mobile notification bell pill to the Royal Emerald header in Light Mode",
+                                          "Moved the quick Dark/Light toggle into the profile menu on narrow phones so screen and user titles never truncate"
                                       ]
                       }
                   ],
