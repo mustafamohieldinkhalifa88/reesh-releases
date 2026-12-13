@@ -1,54 +1,52 @@
 {
-    "version":  "2.64.0",
-    "build":  92,
-    "releaseDate":  "2026-12-13",
+    "version":  "2.65.0",
+    "build":  93,
+    "releaseDate":  "2026-12-14",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.64.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.64.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.64.0/Reesh_setup.exe",
-    "windowsSha256":  "c6a0988a0a74ea28c62917b07c9758939a12f36b1730519b2164c086734493fe",
-    "androidSha256":  "9e007d6e6f8537eaed48b87e50ae75812f5c1a6974fee45c59b7afd5ad22caba",
-    "title":  "منظومة ريش v2.64.0 — البياعات متعددة العربيات وبيع العنابر (كامل / جزئي)",
-    "titleEn":  "Reesh ERP v2.64.0 — Multi-Truck Sale Events \u0026 Per-Barn Full/Partial Sales",
-    "summary":  "إطلاق نظام «البياعات» الموحد لتسجيل بيع عنبر واحد أو عدة عنابر (كامل أو جزئي) على أكثر من عربية تاجر + دفعات سردة في يوم واحد أو عدة أيام، مع خانة اختيارية لـ «نافق التحميل بالمزرعة» ومزامنة تلقائية للرصيد الحي وتجميد العنابر المباعة بالكامل في التقرير اليومي والـ PDF.",
-    "summaryEn":  "Introduced unified Sale Events supporting full, multiple, or partial barn sales loaded across multiple trader trucks and culls batches over one or more days, with optional farm loading mortality and automatic daily report balance sync and sold-out barn freezing.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.65.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.65.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.65.0/Reesh_setup.exe",
+    "windowsSha256":  "97aefa80de3f727d300f0ccd860d88460aa58153332c595dd8466b7720a16b4e",
+    "androidSha256":  "6dbc328eadba26ef8078cced8b8bcfc07f4df72e5d681f49ccbd050d2a052494",
+    "title":  "منظومة ريش v2.65.0 — الوضع الفاتح «الزمرد النهاري الملكي» مع إبقاء الداكن افتراضياً",
+    "titleEn":  "Reesh ERP v2.65.0 — Royal Emerald Daylight Light Mode",
+    "summary":  "إضافة الوضع الفاتح المتكامل «الزمرد النهاري الملكي» المتناسق مع هوية ريش (خلفية نهارية ناصعة، بطاقات بيضاء بحدود خضراء ناعمة، شريط جانبي وترويسة موبايل زمردي ملكي، ولمسات ذهبية دافئة)، مع بقاء الوضع الداكن افتراضياً وتوفير التبديل الفوري (داكن / فاتح / تلقائي) وحفظ اختيار كل مستخدم.",
+    "summaryEn":  "Introduced the full Royal Emerald Daylight Light Mode tailored to Reesh\u0027s emerald-and-gold identity, keeping Dark Mode as default while adding instant Dark / Light / System switching persisted per user across Desktop, Web, and Android.",
     "highlights":  [
-                       "شاشة «بياعة جديدة» موحدة لاختيار عنبر أو عدة عنابر (كامل العنبر أو بيع جزئي) وتوزيعها على عدة عربيات تاجر + دفعات سردة بزر «نفس التاجر والسعر»",
-                       "خانة اختيارية صريحة لـ «نافق تحميل بالمزرعة» تُخصم كنافق مزرعة دون المساس بقاعدة أن نافق العربية بعد الميزان يتحمله التاجر",
-                       "مزامنة تلقائية لخانة «مباع اليوم» في التقرير اليومي وتجميد العنابر المباعة بالكامل في الأيام اللاحقة مع تحديث تقارير PDF والنسخ الاحتياطي"
+                       "تصميم الوضع الفاتح «الزمرد النهاري الملكي» عالي التباين (WCAG AAA) لقراءة مريحة تحت أشعة الشمس وفي العمل المكتبي الطويل",
+                       "زر تبديل سريع (الشمس/القمر) في الشريط العلوي والشريط الجانبي وشاشة الدخول، مع خيارات (داكن / فاتح / تلقائي حسب الجهاز) في الإعدادات",
+                       "تكييف كامل لجميع الشاشات والبطاقات ومنتقيات التاريخ والرسوم البيانية وإصلاح تجاوز الشريط السفلي على الشاشات الضيقة"
                    ],
     "highlightsEn":  [
-                         "Unified Sale Event editor for full, multiple, or partial barn sales across multiple trader trucks and culls batches with a quick Same Buyer/Price copy button",
-                         "Optional explicit Farm Loading Mortality field deducted as farm mortality while keeping post-weighbridge truck mortality on the trader",
-                         "Automatic daily report sold-birds sync and sold-out barn freezing on subsequent days, plus updated Settlement \u0026 Daily PDFs and encrypted backup support"
+                         "High-contrast Royal Emerald Daylight Light Mode (WCAG AAA) designed for both bright outdoor farm use and long desktop sessions",
+                         "Quick Sun/Moon toggle in the top bar, desktop sidebar, and login screen, plus Dark / Light / System selector in Settings",
+                         "Full theme adaptation across all screens, cards, dialogs, date pickers, charts, and narrow-phone bottom bar polish"
                      ],
     "changelog":  [
                       {
-                          "category":  "البياعات متعددة العربيات وبيع العنابر",
-                          "categoryEn":  "Multi-Truck \u0026 Per-Barn Sales",
+                          "category":  "الوضع الفاتح والهوية المتكيفة",
+                          "categoryEn":  "Royal Emerald Daylight Theme",
                           "items":  [
-                                        "إضافة شاشة «تسجيل بياعة جديدة» لربط عنبر واحد أو عدة عنابر (كامل أو جزئي) بعدة عربيات تاجر وكارتات ميزان ودفعات سردة في نفس اليوم",
-                                        "إضافة خانة «نافق تحميل بالمزرعة (اختياري)» ومطابقة حية بين المحمَّل على العربيات والمسحوب من العنابر مع تنبيه فترة السحب الدوائي",
-                                        "تحديث شاشة مبيعات الدورة وتقرير تصفية البيع (PDF) لعرض ملخص البياعات وتوزيع العنابر وعمود العنبر لكل عربية"
+                                        "إضافة نظام المظهر المتكيف (ThemeProvider) مع بقاء الوضع الداكن افتراضياً وحفظ تفضيل المستخدم محلياً",
+                                        "تطبيق لوحة الزمرد النهاري الملكي: خلفية نهارية ناصعة (#F4F7F5)، بطاقات بيضاء (#FFFFFF)، شريط جانبي وترويسة موبايل زمردي ملكي (#0C3B2E)، وأزرار ذهبية غنية",
+                                        "إضافة أزرار التبديل السريع بين الداكن والفاتح في الشريط العلوي والشريط الجانبي وشاشة الدخول، وقسم «مظهر التطبيق» في الإعدادات"
                                     ],
                           "itemsEn":  [
-                                          "Added unified Sale Event editor linking single, multiple, or partial barns to multiple trader truck weighbridge tickets and culls batches",
-                                          "Added optional Farm Loading Mortality field, live barn-vs-truck reconciliation bar, and withdrawal period guard",
-                                          "Updated Cycle Sales screen and Sale Settlement PDF with Sale Events \u0026 Barn Allocation summary and per-truck barn column"
+                                          "Added adaptive ThemeProvider keeping Dark Mode default while persisting user preference (Dark / Light / System)",
+                                          "Applied Royal Emerald Daylight palette: crisp daylight canvas (#F4F7F5), pure white cards (#FFFFFF), royal emerald sidebar \u0026 mobile header (#0C3B2E), and warm burnished gold accents",
+                                          "Added quick theme switches in the header, sidebar, and login screen plus an Appearance selector in Settings"
                                       ]
                       },
                       {
-                          "category":  "التقرير اليومي والنسخ الاحتياطي",
-                          "categoryEn":  "Daily Report \u0026 Backup Sync",
+                          "category":  "جودة العرض والتجاوب عبر المنصات",
+                          "categoryEn":  "Cross-Platform Visual Polish",
                           "items":  [
-                                        "إضافة خانة «مباع اليوم (طائر)» لكل عنبر بمزامنة تلقائية من البياعات دون خصم مزدوج في تصفية الدورة",
-                                        "تجميد العنابر المباعة بالكامل في الأيام اللاحقة (تم البيع بالكامل) مع حفظ تراكمي النافق والعلف مجمداً في الواجهة وتقرير PDF",
-                                        "تحديث منظومة النسخ الاحتياطي المشفر والاستعادة لتشمل جداول البياعات وتوزيع العنابر تلقائياً"
+                                        "مراجعة وتكييف كافة الألوان الثابتة وبطاقات الزجاج ومنتقيات التاريخ ونوافذ التحديث ودليل البدء السريع للعمل بوضوح تام في الوضعين الداكن والفاتح",
+                                        "إصلاح تجاوز طفيف في شريط التنقل السفلي على الهواتف الضيقة (360px) وتحسين تجاوب شاشة تسجيل الدخول"
                                     ],
                           "itemsEn":  [
-                                          "Added per-barn Sold Today field auto-synced from Sale Events without double-deduction in cycle settlement",
-                                          "Froze sold-out barns on subsequent days with preserved cumulative mortality and feed in both UI and Daily Report PDF",
-                                          "Updated encrypted backup and restore pipeline to include sale events and barn allocations"
+                                          "Audited and adapted hardcoded colors, GlassPanel cards, date pickers, update modals, and quick start tour for crisp legibility in both modes",
+                                          "Fixed minor bottom navigation bar overflow on narrow phones (360px) and refined login screen mobile layout"
                                       ]
                       }
                   ],
