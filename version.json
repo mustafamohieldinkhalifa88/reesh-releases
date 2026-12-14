@@ -1,50 +1,38 @@
 {
-    "version":  "2.66.0",
-    "build":  94,
+    "version":  "2.67.0",
+    "build":  95,
     "releaseDate":  "2026-12-14",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.66.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.66.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.66.0/Reesh_setup.exe",
-    "windowsSha256":  "a64d0301c6792e588f0b656d13fc21b325dbfdfc55dc3143680c652efcb8c1ca",
-    "androidSha256":  "abdc005bc36531871874660f841ddeb2b19e46c5594237144a31d7ac14741e9f",
-    "title":  "منظومة ريش v2.66.0 — تحسينات تباين الوضع الفاتح وترويسة الموبايل",
-    "titleEn":  "Reesh ERP v2.66.0 — Light Mode Contrast \u0026 Mobile Header Polish",
-    "summary":  "معالجة كاملة لتباين كافة النصوص والبطاقات والشارات في الوضع الفاتح (مؤشر الالتزام بالبرنامج الوقائي، تنبيهات السحب والعلاجات، الفيتامينات والدورات، والحاسبات الميدانية)، وتحسين ترويسة الموبايل العلوية لمنح العناوين مساحة كاملة وتناسق جرس الإشعارات.",
-    "summaryEn":  "Polished Light Mode contrast across all badges, compliance banners, withdrawal alerts, cycle notices, and field calculators, and refined the mobile Royal Emerald header for wider title space and unified notification bell styling.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.67.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.67.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.67.0/Reesh_setup.exe",
+    "windowsSha256":  "0f584fda6cf59e982009eadcbe7b038cb45641f141c044615c8996ef8d7c4dd0",
+    "androidSha256":  "ed03883856bfd5dc20ba20cab6331f4d670f06812de989bb8041fec2251e1371",
+    "title":  "منظومة ريش v2.67.0 — إصلاح ظهور أيقونات الترويسة في الوضع الفاتح",
+    "titleEn":  "Reesh ERP v2.67.0 — Light Mode Header Icons Fix",
+    "summary":  "إصلاح تلوين أيقونات الإعدادات واللغة ومراقبة الموارد في الشريط العلوي الزمردي الملكي في الوضع الفاتح (لوحة تحكم الشركات ومراقبة الموارد والترويسة الرئيسية)، مع تحسين عرض عنوان «لوحة تحكم الشركات» على الموبايل.",
+    "summaryEn":  "Fixed visibility of Settings, Language, and Resource Monitor icons on the Royal Emerald AppBar in Light Mode across Companies Dashboard, System Metrics, and mobile AppShell, and improved mobile title fitting.",
     "highlights":  [
-                       "تباين حاد وواضح لمؤشر الالتزام بالبرنامج الوقائي، شارات الفيتامينات والعلاجات، وتنبيهات فترة السحب في الوضع الفاتح",
-                       "تحسين ترويسة الموبايل العلوية: دمج جرس الإشعارات مع لون الترويسة الزمردي ونقل تبديل المظهر لقائمة الحساب على الشاشات الضيقة لمنع قص العناوين",
-                       "توحيد درجات الذهبي والتحذيرات النهارية في كافة شاشات الدورات والتقارير وكارت الأداء والحاسبات الميدانية"
+                       "إظهار أيقونات الإعدادات واللغة ومراقبة الموارد بوضوح ذهبي لامع فوق الشريط العلوي الزمردي الملكي في الوضع الفاتح",
+                       "تحسين تناسق ومساحة عنوان «لوحة تحكم الشركات» على شاشات الهواتف لمنع القص",
+                       "تأمين تلوين أيقونات الإجراءات (actionsIconTheme) عبر كافة الترويسات الزمردية في الوضع الفاتح"
                    ],
     "highlightsEn":  [
-                         "Sharp contrast for Health Protocol compliance cards, vitamin/treatment badges, and withdrawal alerts in Light Mode",
-                         "Refined mobile header: unified notification bell pill with the Royal Emerald bar and moved quick theme toggle into the account menu on narrow screens",
-                         "Unified burnished daylight gold and warning colors across cycles, daily reports, performance card, and field calculators"
+                         "Fixed Settings, Language, and Analytics icon contrast on the Royal Emerald header in Light Mode",
+                         "Refined Companies Dashboard header spacing on mobile so titles display cleanly without truncation",
+                         "Explicitly configured actionsIconTheme on all Royal Emerald headers in Light Mode"
                      ],
     "changelog":  [
                       {
-                          "category":  "تحسينات تباين الوضع الفاتح",
-                          "categoryEn":  "Light Mode Contrast Polish",
+                          "category":  "إصلاحات الوضع الفاتح",
+                          "categoryEn":  "Light Mode Fixes",
                           "items":  [
-                                        "إصلاح تباين عنوان وسطر الإنجاز وشريط التقدم في بطاقة «مؤشر الالتزام بالبرنامج الوقائي» وبطاقات البنود المكتملة",
-                                        "تغميق درجات الذهبي النهاري والفيتامينات واستبدال كافة النصوص الصفراء/الرمادية الفاتحة في التقرير اليومي والدورات والتفريخ والأداء والحاسبات"
+                                        "تعيين actionsIconTheme وتلوين أيقونات الإعدادات واللغة ومراقبة الموارد بالذهبي الفاتح (#F7D788) وأيقونة الخروج باللون المرجاني الواضح في لوحة تحكم الشركات",
+                                        "توحيد actionsIconTheme على الترويسة الزمردية الملكية في شاشة مراقبة الموارد والغلاف الرئيسي للتطبيق (AppShell)"
                                     ],
                           "itemsEn":  [
-                                          "Fixed text and progress bar contrast in the Health Protocol compliance banner and completed protocol items",
-                                          "Deepened daylight gold and vitamin greens and replaced faint amber/grey text across daily reports, cycles, hatchery, performance, and calculators"
-                                      ]
-                      },
-                      {
-                          "category":  "ترويسة الموبايل العلوية",
-                          "categoryEn":  "Mobile AppBar Refinement",
-                          "items":  [
-                                        "توحيد خلفية جرس الإشعارات مع الترويسة الزمردية الملكية في الوضع الفاتح",
-                                        "إتاحة تبديل المظهر (داكن/فاتح) داخل قائمة الملف الشخصي على الهواتف الضيقة لمنح عنوان الشاشة واسم المستخدم مساحة كاملة"
-                                    ],
-                          "itemsEn":  [
-                                          "Matched the mobile notification bell pill to the Royal Emerald header in Light Mode",
-                                          "Moved the quick Dark/Light toggle into the profile menu on narrow phones so screen and user titles never truncate"
+                                          "Configured actionsIconTheme and bright champagne-gold (#F7D788) icons for Settings, Language, and Analytics on Companies Dashboard",
+                                          "Unified actionsIconTheme on Royal Emerald AppBars in System Metrics and AppShell"
                                       ]
                       }
                   ],
