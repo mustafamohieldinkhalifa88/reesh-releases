@@ -1,40 +1,40 @@
 {
-    "version":  "2.68.0",
-    "build":  96,
-    "releaseDate":  "2026-12-14",
+    "version":  "2.69.0",
+    "build":  97,
+    "releaseDate":  "2026-12-15",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.68.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.68.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.68.0/Reesh_setup.exe",
-    "windowsSha256":  "7dc76767d434bdd19e5c13fe2bb3e4f31136d0ff6f464250a2e38e5bb7084cf1",
-    "androidSha256":  "d6b8531bd544f24fcc17a62a68627c6a1fe1fffdcbe36212146b00e068d44028",
-    "title":  "منظومة ريش v2.68.0 — ربط الموقع الرسمي لفريق التطوير التفاعلي",
-    "titleEn":  "Reesh ERP v2.68.0 — Interactive Developer Website Integration",
-    "summary":  "إضافة وربط الموقع الرسمي لفريق التطوير (MK Software \u0026 App Development) بروابط تفاعلية داخل التطبيق (حول التطبيق، الدعم الفني، شاشات الدخول والترحيب وانتهاء التجربة)، وتذييل تقارير الـ PDF الصادرة، والموقع الترويجي وملفات الـ PDF التعريفية.",
-    "summaryEn":  "Integrated clickable links to the official MK Software \u0026 App Development website across the app (About, Technical Support, Login, Welcome, and Trial Expired screens), operational PDF footers, promotional website, and documentation PDFs.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.69.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.69.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.69.0/Reesh_setup.exe",
+    "windowsSha256":  "3ae8b4f6b19e6cee809ab7ca7c96274847eee53bb8b0d7c2176908e13d5eeff0",
+    "androidSha256":  "382476d7f42afcc9b6362f07dfb93d1f82c956f81adc2254c217a3f24aed3874",
+    "title":  "منظومة ريش v2.69.0 — إصلاح شعارات الشركات على الويب والشاشة السوداء على ويندوز",
+    "titleEn":  "Reesh ERP v2.69.0 — Web Company Logos \u0026 Windows Black Screen Fix",
+    "summary":  "تحديث سياسة الأمان (CSP) وإضافة بديل عرض مرن لشعارات الشركات على نسخة الويب، ومنع ظهور الشاشة السوداء في نسخة ويندوز بعد التصغير بجانب الساعة أو الاستيقاظ من وضع السكون أو بطء الشبكة عند الإقلاع.",
+    "summaryEn":  "Updated Firebase Hosting CSP (*.r2.dev) and added CORS-safe web logo fallback for company logos, and eliminated Windows black screen on startup, sleep/resume, and system tray restore.",
     "highlights":  [
-                       "تفعيل النقر على شارة وبطاقة فريق التطوير في شاشات حول التطبيق والدخول والترحيب وانتهاء التجربة لفتح الموقع الرسمي",
-                       "إضافة بطاقة «الموقع الإلكتروني لفريق التطوير» داخل نافذة الدعم الفني والمساعدة",
-                       "تضمين رابط تفاعلي قابل للنقر في تذييل كافة تقارير الـ PDF الصادرة من التطبيق، وفي الموقع الترويجي وملفات الـ PDF التعريفية"
+                       "إظهار شعارات الشركات على نسخة الويب بكفاءة كاملة مع دعم Cloudflare R2 والروابط المباشرة دون قيود CORS",
+                       "منع الشاشة السوداء على ويندوز نهائياً عبر إعادة رسم الواجهة تلقائياً عند الاستعادة من شريط الساعة أو الاستيقاظ من وضع السكون",
+                       "تأخير إظهار نافذة ويندوز إلى ما بعد رسم الإطار الأول مع مهلة أمان لفحوصات الشبكة عند بدء التشغيل"
                    ],
     "highlightsEn":  [
-                         "Made MK Software \u0026 App Development badges and About card clickable to open the official website",
-                         "Added a Developer Team Website shortcut inside Technical Support dialogs",
-                         "Embedded clickable website links across all operational PDF footers, the promotional website, and documentation PDFs"
+                         "Fixed company logo loading on Web via updated CSP (*.r2.dev) and CORS-safe HTML fallback",
+                         "Eliminated Windows black screen after tray minimize or sleep/hibernate via automatic Win32 ForceRedraw and Flutter frame refresh",
+                         "Deferred desktop window reveal until after first frame render with bounded startup network timeouts"
                      ],
     "changelog":  [
                       {
-                          "category":  "الهوية وروابط فريق التطوير",
-                          "categoryEn":  "Developer Branding \u0026 Links",
+                          "category":  "استقرار الويب وسطح المكتب",
+                          "categoryEn":  "Web \u0026 Desktop Stability",
                           "items":  [
-                                        "توحيد رابط موقع فريق التطوير (mk-software-development.vercel.app) في الثوابت المركزية وتفعيل الضغط على DevTeamBadge مع تلميح ومؤشر يد",
-                                        "إضافة رابط تفاعلي في نافذة الدعم الفني وشاشة انتهاء الفترة التجريبية وتذييل تقارير الـ PDF التشغيلية",
-                                        "ربط شعار فريق التطوير بالموقع الرسمي في الموقع الترويجي وإعادة توليد الدليل التعريفي ودليل المستخدم وبطاقة الأسعار بروابط تفاعلية"
+                                        "إضافة https://*.r2.dev إلى سياسة connect-src في firebase.json وإضافة مكوّن ResilientNetworkImage ببديل HTML \u003cimg\u003e على الويب في لوحة الشركات والشريط العلوي والشعار",
+                                        "اعتراض رسائل WM_SHOWWINDOW وWM_ACTIVATE وWM_POWERBROADCAST وWM_DISPLAYCHANGE في flutter_window.cpp وإرسال أمر إعادة الرسم من main.cpp وDesktopTray",
+                                        "نقل إظهار نافذة ويندوز في main.dart إلى ما بعد runApp() وتقييد مهلة خدمات الإقلاع لتفادي أي نافذة فارغة"
                                     ],
                           "itemsEn":  [
-                                          "Centralized the MK Software \u0026 App Development website URL and made DevTeamBadge interactive across auth and settings screens",
-                                          "Added Developer Website links to Support dialogs, Trial Expired screen, and operational PDF footers",
-                                          "Linked developer branding across the promotional website and regenerated Pricing Card, Brochure, and User Guide PDFs with clickable links"
+                                          "Allowed https://*.r2.dev in firebase.json CSP connect-src and introduced ResilientNetworkImage with web HTML \u003cimg\u003e fallback",
+                                          "Handled WM_SHOWWINDOW, WM_ACTIVATE, WM_POWERBROADCAST, and WM_DISPLAYCHANGE in flutter_window.cpp plus single-instance and tray repaint triggers",
+                                          "Moved desktop window show after runApp() with bounded startup timeouts to prevent blank launch windows"
                                       ]
                       }
                   ],
