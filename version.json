@@ -1,45 +1,43 @@
 {
-    "version": "2.70.0",
-    "build": 98,
-    "releaseDate": "2026-12-26",
-    "minRequiredVersion": "2.8.0",
-    "windowsUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.70.0/Reesh_setup.exe",
-    "androidApkUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.70.0/Reesh.apk",
-    "downloadUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.70.0/Reesh_setup.exe",
-    "windowsSha256": "0bb47e1bef097a289e69d9aa9dc77e08d87e4992ad04dadfb2c211c44f6543e2",
-    "androidSha256": "5c45d5ca1f72484f0695c8c7688f99be4fc4eccc1b4e60c3e4eb8f67eb288b07",
-    "title": "منظومة ريش v2.70.0 — الإلزام الحصري لصيدلية المزرعة والربط الجماعي للعلاجات",
-    "titleEn": "Reesh ERP v2.70.0 — Exclusive Farm Pharmacy & Bulk Treatment Linking",
-    "summary": "إلزام اختيار علاجات التقرير اليومي حصرياً من رصيد صيدلية المزرعة مع الخصم التلقائي، وإصلاح ظهور قائمة الأدوية في وضع التعديل، وإضافة شاشة الربط الجماعي لربط العلاجات السابقة بدفعة واحدة مع إبقاء التحصينات الخارجية في خانة الملاحظات.",
-    "summaryEn": "Enforced exclusive dispensing of daily report treatments from farm pharmacy stock with automatic deduction, fixed edit-mode farm medicine loading, and added a bulk treatment linking screen for legacy treatments while keeping external vaccinations in Notes.",
-    "highlights": [
-        "صرف علاجات التقرير اليومي حصرياً من رصيد صيدلية المزرعة مع عرض الرصيد المتاح حياً وخصمه تلقائياً",
-        "إضافة شاشة الربط الجماعي داخل «أدوية المزرعة» لربط العلاجات المسجّلة سابقاً بدفعة واحدة مع اقتراح ذكي للأصناف دون إعادة إدخال التقارير",
-        "إصلاح ظهور قائمة أدوية المزرعة في وضع تعديل التقرير اليومي وتضمين الأدوية المحوّلة والتسويات",
-        "حماية مزدوجة على مستوى قاعدة البيانات والواجهة مع إبقاء التحصينات الخارجية في خانة الملاحظات والتوافق الكامل مع الشركات غير المفعّلة للصيدلية"
-    ],
-    "highlightsEn": [
-        "Exclusive farm pharmacy dispensing in Daily Reports with live available balance and automatic stock deduction",
-        "Bulk Treatment Linking screen inside Farm Pharmacy to link historical treatments in one batch with smart auto-suggestions",
-        "Fixed farm medicine loading in Daily Report edit mode and included transferred/adjusted farm stock",
-        "Dual database + UI enforcement while keeping external vaccinations in Notes and full backward compatibility"
-    ],
-    "changelog": [
-        {
-            "category": "صيدلية المزرعة والتقرير اليومي",
-            "categoryEn": "Farm Pharmacy & Daily Report",
-            "items": [
-                "تفعيل الإلزام الحصري لصرف العلاجات من رصيد صيدلية المزرعة متى كانت الصيدلية مفعّلة بالشركة وإزالة الإدخال اليدوي الحر",
-                "إضافة شاشة «ربط علاجات الدورة» داخل «أدوية المزرعة» مع اقتراح ذكي للأصناف وتخطي آمن للتحصينات الخارجية",
-                "إصلاح تحميل أدوية المزرعة في وضع تعديل التقرير اليومي وتوسيع الخيارات لتشمل التحويلات والتسويات"
-            ],
-            "itemsEn": [
-                "Enforced exclusive farm pharmacy treatment selection when company pharmacy is active, removing manual free-text drugs",
-                "Added bulk 'Link Cycle Treatments' screen inside Farm Pharmacy with smart matching and safe skipping of external vaccinations",
-                "Fixed farm medicines loading in Daily Report edit mode and included transfers and stock adjustments"
-            ]
-        }
-    ],
-    "notes": "يتم تثبيت التحديث بأمان تام فوق نسختك الحالية دون أي مساس ببياناتك المحفوظة.",
-    "notesEn": "The update installs safely over your current installation without affecting any of your saved data."
+    "version":  "2.71.0",
+    "build":  99,
+    "releaseDate":  "2026-12-26",
+    "minRequiredVersion":  "2.8.0",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
+    "windowsSha256":  "c3dd98a10f881747b063527f6a613f1b2548602f94b6f8334da0edeff780577f",
+    "androidSha256":  "2e995998942f9fe0466de95fbb5a03261267b650e45489224af425c80a542478",
+    "title":  "منظومة ريش v2.71.0 — إصلاح شعارات الشركات على الويب والشاشة السوداء على ويندوز",
+    "titleEn":  "Reesh ERP v2.71.0 — Web Company Logos \u0026 Windows Black Screen Fix",
+    "summary":  "تحديث سياسة الأمان (CSP) وإضافة بديل عرض مرن لشعارات الشركات على نسخة الويب، ومنع ظهور الشاشة السوداء في نسخة ويندوز بعد التصغير بجانب الساعة أو الاستيقاظ من وضع السكون أو بطء الشبكة عند الإقلاع.",
+    "summaryEn":  "Updated Firebase Hosting CSP (*.r2.dev) and added CORS-safe web logo fallback for company logos, and eliminated Windows black screen on startup, sleep/resume, and system tray restore.",
+    "highlights":  [
+                       "إظهار شعارات الشركات على نسخة الويب بكفاءة كاملة مع دعم Cloudflare R2 والروابط المباشرة دون قيود CORS",
+                       "منع الشاشة السوداء على ويندوز نهائياً عبر إعادة رسم الواجهة تلقائياً عند الاستعادة من شريط الساعة أو الاستيقاظ من وضع السكون",
+                       "تأخير إظهار نافذة ويندوز إلى ما بعد رسم الإطار الأول مع مهلة أمان لفحوصات الشبكة عند بدء التشغيل"
+                   ],
+    "highlightsEn":  [
+                         "Fixed company logo loading on Web via updated CSP (*.r2.dev) and CORS-safe HTML fallback",
+                         "Eliminated Windows black screen after tray minimize or sleep/hibernate via automatic Win32 ForceRedraw and Flutter frame refresh",
+                         "Deferred desktop window reveal until after first frame render with bounded startup network timeouts"
+                     ],
+    "changelog":  [
+                      {
+                          "category":  "استقرار الويب وسطح المكتب",
+                          "categoryEn":  "Web \u0026 Desktop Stability",
+                          "items":  [
+                                        "إضافة https://*.r2.dev إلى سياسة connect-src في firebase.json وإضافة مكوّن ResilientNetworkImage ببديل HTML \u003cimg\u003e على الويب في لوحة الشركات والشريط العلوي والشعار",
+                                        "اعتراض رسائل WM_SHOWWINDOW وWM_ACTIVATE وWM_POWERBROADCAST وWM_DISPLAYCHANGE في flutter_window.cpp وإرسال أمر إعادة الرسم من main.cpp وDesktopTray",
+                                        "نقل إظهار نافذة ويندوز في main.dart إلى ما بعد runApp() وتقييد مهلة خدمات الإقلاع لتفادي أي نافذة فارغة"
+                                    ],
+                          "itemsEn":  [
+                                          "Allowed https://*.r2.dev in firebase.json CSP connect-src and introduced ResilientNetworkImage with web HTML \u003cimg\u003e fallback",
+                                          "Handled WM_SHOWWINDOW, WM_ACTIVATE, WM_POWERBROADCAST, and WM_DISPLAYCHANGE in flutter_window.cpp plus single-instance and tray repaint triggers",
+                                          "Moved desktop window show after runApp() with bounded startup timeouts to prevent blank launch windows"
+                                      ]
+                      }
+                  ],
+    "notes":  "يتم تثبيت التحديث بأمان تام فوق نسختك الحالية دون أي مساس ببياناتك المحفوظة.",
+    "notesEn":  "The update installs safely over your current installation without affecting any of your saved data."
 }
