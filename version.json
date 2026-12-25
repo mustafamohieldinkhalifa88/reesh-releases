@@ -1,43 +1,45 @@
 {
-    "version":  "2.71.0",
-    "build":  99,
-    "releaseDate":  "2026-12-26",
-    "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
-    "windowsSha256":  "c3dd98a10f881747b063527f6a613f1b2548602f94b6f8334da0edeff780577f",
-    "androidSha256":  "2e995998942f9fe0466de95fbb5a03261267b650e45489224af425c80a542478",
-    "title":  "منظومة ريش v2.71.0 — إصلاح شعارات الشركات على الويب والشاشة السوداء على ويندوز",
-    "titleEn":  "Reesh ERP v2.71.0 — Web Company Logos \u0026 Windows Black Screen Fix",
-    "summary":  "تحديث سياسة الأمان (CSP) وإضافة بديل عرض مرن لشعارات الشركات على نسخة الويب، ومنع ظهور الشاشة السوداء في نسخة ويندوز بعد التصغير بجانب الساعة أو الاستيقاظ من وضع السكون أو بطء الشبكة عند الإقلاع.",
-    "summaryEn":  "Updated Firebase Hosting CSP (*.r2.dev) and added CORS-safe web logo fallback for company logos, and eliminated Windows black screen on startup, sleep/resume, and system tray restore.",
-    "highlights":  [
-                       "إظهار شعارات الشركات على نسخة الويب بكفاءة كاملة مع دعم Cloudflare R2 والروابط المباشرة دون قيود CORS",
-                       "منع الشاشة السوداء على ويندوز نهائياً عبر إعادة رسم الواجهة تلقائياً عند الاستعادة من شريط الساعة أو الاستيقاظ من وضع السكون",
-                       "تأخير إظهار نافذة ويندوز إلى ما بعد رسم الإطار الأول مع مهلة أمان لفحوصات الشبكة عند بدء التشغيل"
-                   ],
-    "highlightsEn":  [
-                         "Fixed company logo loading on Web via updated CSP (*.r2.dev) and CORS-safe HTML fallback",
-                         "Eliminated Windows black screen after tray minimize or sleep/hibernate via automatic Win32 ForceRedraw and Flutter frame refresh",
-                         "Deferred desktop window reveal until after first frame render with bounded startup network timeouts"
-                     ],
-    "changelog":  [
-                      {
-                          "category":  "استقرار الويب وسطح المكتب",
-                          "categoryEn":  "Web \u0026 Desktop Stability",
-                          "items":  [
-                                        "إضافة https://*.r2.dev إلى سياسة connect-src في firebase.json وإضافة مكوّن ResilientNetworkImage ببديل HTML \u003cimg\u003e على الويب في لوحة الشركات والشريط العلوي والشعار",
-                                        "اعتراض رسائل WM_SHOWWINDOW وWM_ACTIVATE وWM_POWERBROADCAST وWM_DISPLAYCHANGE في flutter_window.cpp وإرسال أمر إعادة الرسم من main.cpp وDesktopTray",
-                                        "نقل إظهار نافذة ويندوز في main.dart إلى ما بعد runApp() وتقييد مهلة خدمات الإقلاع لتفادي أي نافذة فارغة"
-                                    ],
-                          "itemsEn":  [
-                                          "Allowed https://*.r2.dev in firebase.json CSP connect-src and introduced ResilientNetworkImage with web HTML \u003cimg\u003e fallback",
-                                          "Handled WM_SHOWWINDOW, WM_ACTIVATE, WM_POWERBROADCAST, and WM_DISPLAYCHANGE in flutter_window.cpp plus single-instance and tray repaint triggers",
-                                          "Moved desktop window show after runApp() with bounded startup timeouts to prevent blank launch windows"
-                                      ]
-                      }
-                  ],
-    "notes":  "يتم تثبيت التحديث بأمان تام فوق نسختك الحالية دون أي مساس ببياناتك المحفوظة.",
-    "notesEn":  "The update installs safely over your current installation without affecting any of your saved data."
+    "version": "2.71.0",
+    "build": 99,
+    "releaseDate": "2026-12-26",
+    "minRequiredVersion": "2.8.0",
+    "windowsUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
+    "androidApkUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh.apk",
+    "downloadUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
+    "windowsSha256": "c3dd98a10f881747b063527f6a613f1b2548602f94b6f8334da0edeff780577f",
+    "androidSha256": "2e995998942f9fe0466de95fbb5a03261267b650e45489224af425c80a542478",
+    "title": "منظومة ريش v2.71.0 — إصلاح شامل لقصّ نصوص الأزرار وتنسيق الموبايل والوضع الفاتح",
+    "titleEn": "Reesh ERP v2.71.0 — Mobile Button Clipping, Header & Light Mode Polish",
+    "summary": "إصلاح جذري لمنع قصّ النصوص العربية داخل الأزرار على الهواتف الضيقة وتكبير الخط (مثل الرعاية البيطرية وكشف تسوية العهدة وأرشيف الدورات والصيدلية)، ومنع تداخل جرس الإشعارات مع شعار الشركة في الشريط العلوي، وتحسين تباين شارات الصيدلية في الوضع الفاتح.",
+    "summaryEn": "Fixed vertical text clipping inside buttons on narrow phones and large system fonts across Cycle Management, Archive, Reports, Settings, and Pharmacy screens, fixed AppBar logo/bell overlap, and improved Light Mode badge contrast.",
+    "highlights": [
+        "إصلاح قصّ نص زر «الرعاية البيطرية» و«كشف تسوية العهدة والمصروفات والسندات» وجميع أزرار إدارة الدورة والمزرعة وأرشيف الدورات",
+        "ضبط تباعد وأحجام الشعارات والأيقونات في شريط شاشة إدارة الدورة على الموبايل لمنع تداخل جرس الإشعارات مع شعار الشركة",
+        "تحسين الحشو العمودي الافتراضي لجميع الأزرار في الوضعين الفاتح والداكن مع تمدد مرن عند التفاف النص",
+        "تحسين تبويبات صيدلية الشركة على الشاشات الضيقة وتوحيد ألوان التنبيهات والشارات لتباين أوضح في الوضع الفاتح"
+    ],
+    "highlightsEn": [
+        "Fixed text clipping in Veterinary Care, Custody Settlement, Cycle Archive, Reports, and Pharmacy buttons",
+        "Adjusted narrow-mobile AppBar spacing in Cycle Management to prevent logo and notification bell overlap",
+        "Improved global button vertical padding and flexible minHeight across Light and Dark themes",
+        "Improved Company Pharmacy tab layout on narrow screens and unified Light Mode warning badge contrast"
+    ],
+    "changelog": [
+        {
+            "category": "تحسينات واجهة الموبايل والوضع الفاتح",
+            "categoryEn": "Mobile UI & Light Mode Polish",
+            "items": [
+                "تحويل الأزرار الثابتة الارتفاع إلى ارتفاع مرن عبر 12 شاشة رئيسية وتحديث الحشو الافتراضي في app_theme.dart",
+                "إصلاح تداخل جرس الإشعارات مع شعار الشركة في شريط شاشة إدارة الدورة على الهواتف الضيقة (< 480px)",
+                "تحسين تبويبات صيدلية الشركة وتوحيد ألوان شارات التحذير عبر AppColors.warning في الوضعين الفاتح والداكن"
+            ],
+            "itemsEn": [
+                "Replaced rigid fixed-height button wrappers with flexible minimum heights across 12 screens and tuned app_theme.dart button padding",
+                "Fixed notification bell and company logo overlap in Cycle Management AppBar on narrow phones (< 480px)",
+                "Improved Company Pharmacy TabBar spacing and unified warning badge colors via AppColors.warning"
+            ]
+        }
+    ],
+    "notes": "يتم تثبيت التحديث بأمان تام فوق نسختك الحالية دون أي مساس ببياناتك المحفوظة.",
+    "notesEn": "The update installs safely over your current installation without affecting any of your saved data."
 }
