@@ -1,45 +1,45 @@
 {
-    "version": "2.71.0",
-    "build": 99,
-    "releaseDate": "2026-12-26",
-    "minRequiredVersion": "2.8.0",
-    "windowsUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
-    "androidApkUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh.apk",
-    "downloadUrl": "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.71.0/Reesh_setup.exe",
-    "windowsSha256": "c3dd98a10f881747b063527f6a613f1b2548602f94b6f8334da0edeff780577f",
-    "androidSha256": "2e995998942f9fe0466de95fbb5a03261267b650e45489224af425c80a542478",
-    "title": "منظومة ريش v2.71.0 — إصلاح شامل لقصّ نصوص الأزرار وتنسيق الموبايل والوضع الفاتح",
-    "titleEn": "Reesh ERP v2.71.0 — Mobile Button Clipping, Header & Light Mode Polish",
-    "summary": "إصلاح جذري لمنع قصّ النصوص العربية داخل الأزرار على الهواتف الضيقة وتكبير الخط (مثل الرعاية البيطرية وكشف تسوية العهدة وأرشيف الدورات والصيدلية)، ومنع تداخل جرس الإشعارات مع شعار الشركة في الشريط العلوي، وتحسين تباين شارات الصيدلية في الوضع الفاتح.",
-    "summaryEn": "Fixed vertical text clipping inside buttons on narrow phones and large system fonts across Cycle Management, Archive, Reports, Settings, and Pharmacy screens, fixed AppBar logo/bell overlap, and improved Light Mode badge contrast.",
-    "highlights": [
-        "إصلاح قصّ نص زر «الرعاية البيطرية» و«كشف تسوية العهدة والمصروفات والسندات» وجميع أزرار إدارة الدورة والمزرعة وأرشيف الدورات",
-        "ضبط تباعد وأحجام الشعارات والأيقونات في شريط شاشة إدارة الدورة على الموبايل لمنع تداخل جرس الإشعارات مع شعار الشركة",
-        "تحسين الحشو العمودي الافتراضي لجميع الأزرار في الوضعين الفاتح والداكن مع تمدد مرن عند التفاف النص",
-        "تحسين تبويبات صيدلية الشركة على الشاشات الضيقة وتوحيد ألوان التنبيهات والشارات لتباين أوضح في الوضع الفاتح"
-    ],
-    "highlightsEn": [
-        "Fixed text clipping in Veterinary Care, Custody Settlement, Cycle Archive, Reports, and Pharmacy buttons",
-        "Adjusted narrow-mobile AppBar spacing in Cycle Management to prevent logo and notification bell overlap",
-        "Improved global button vertical padding and flexible minHeight across Light and Dark themes",
-        "Improved Company Pharmacy tab layout on narrow screens and unified Light Mode warning badge contrast"
-    ],
-    "changelog": [
-        {
-            "category": "تحسينات واجهة الموبايل والوضع الفاتح",
-            "categoryEn": "Mobile UI & Light Mode Polish",
-            "items": [
-                "تحويل الأزرار الثابتة الارتفاع إلى ارتفاع مرن عبر 12 شاشة رئيسية وتحديث الحشو الافتراضي في app_theme.dart",
-                "إصلاح تداخل جرس الإشعارات مع شعار الشركة في شريط شاشة إدارة الدورة على الهواتف الضيقة (< 480px)",
-                "تحسين تبويبات صيدلية الشركة وتوحيد ألوان شارات التحذير عبر AppColors.warning في الوضعين الفاتح والداكن"
-            ],
-            "itemsEn": [
-                "Replaced rigid fixed-height button wrappers with flexible minimum heights across 12 screens and tuned app_theme.dart button padding",
-                "Fixed notification bell and company logo overlap in Cycle Management AppBar on narrow phones (< 480px)",
-                "Improved Company Pharmacy TabBar spacing and unified warning badge colors via AppColors.warning"
-            ]
-        }
-    ],
-    "notes": "يتم تثبيت التحديث بأمان تام فوق نسختك الحالية دون أي مساس ببياناتك المحفوظة.",
-    "notesEn": "The update installs safely over your current installation without affecting any of your saved data."
+    "version":  "2.72.0",
+    "build":  100,
+    "releaseDate":  "2026-12-26",
+    "minRequiredVersion":  "2.8.0",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.72.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.72.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.72.0/Reesh_setup.exe",
+    "windowsSha256":  "a0a5ce1d37fb4d018791a14caa4e5677dfdd93de03adb0a32fe6bd7a6dff7995",
+    "androidSha256":  "d65222ae353d83a0e1b135676ddcf81ba381284c636b00eb289e7b87343ec653",
+    "title":  "منظومة ريش v2.72.0 — إصلاح شامل لتنسيق الموبايل ولوحة التحكم وحاسبات المهندس",
+    "titleEn":  "Reesh ERP v2.72.0 — Mobile Dashboard, Field Calculators \u0026 Dropdown Layout Fix",
+    "summary":  "إصلاح كامل لاقتطاع نصوص أزرار لوحة التحكم الرئيسية، ومنع خروج نتائج حاسبات المهندس خارج إطار البطاقات أو تداخل القوائم المنسدلة فوق المفاتيح، وتأمين أكثر من 25 قائمة منسدلة وصفوف أرصدة عبر شاشات التطبيق.",
+    "summaryEn":  "Eliminated text truncation in mobile Admin Dashboard cards, fixed text overflow and Dropdown/Switch collisions across all 4 Field Calculators tabs, and hardened 25+ DropdownButtonFormField widgets and balance rows across the app.",
+    "highlights":  [
+                       "تخطيط عمودي متوازن لبطاقات لوحة التحكم على الموبايل يُظهر العناوين العربية كاملة دون قصّ (...) مع توحيد ارتفاع الصفوف",
+                       "إصلاح خروج نتائج حاسبات المهندس خارج البطاقات (تدفق النبل، مضاعفة وزن 7 أيام، تغير التجانس) وتحويل شرائح التجانس إلى Wrap",
+                       "إصلاح تداخل قائمة خلايا التبريد فوق مفتاح البطاريات وتكديس الحقول المتجاورة تلقائياً على الشاشات الضيقة",
+                       "تفعيل isExpanded على 25 قائمة منسدلة عبر 15 شاشة وتأمين صفوف أرصدة البيض ضد أي Overflow"
+                   ],
+    "highlightsEn":  [
+                         "Balanced vertical mobile layout for 2-column Admin Dashboard cards showing full Arabic titles with zero ellipsis",
+                         "Responsive result rows and Wrap chips across all 4 Field Calculators tabs preventing horizontal card overflow",
+                         "Eliminated Cooling Pad dropdown / Batteries switch collision with responsive field stacking on narrow phones",
+                         "Added isExpanded: true across 25 DropdownButtonFormField widgets and hardened Egg Inventory / Daily Report balance rows"
+                     ],
+    "changelog":  [
+                      {
+                          "category":  "تحسينات واجهة الموبايل ومنع التداخل",
+                          "categoryEn":  "Mobile Responsiveness \u0026 Overflow Fixes",
+                          "items":  [
+                                        "تحويل بطاقات لوحة التحكم ذات العمودين في admin_dashboard_screen.dart إلى تخطيط عمودي على الموبايل مع IntrinsicHeight",
+                                        "إعادة بناء _buildResultRow وإضافة _calcResponsiveRow وتفعيل isExpanded في field_calculators_screen.dart",
+                                        "تأمين 21 قائمة منسدلة إضافية عبر 14 شاشة وصفوف أرصدة البيض في egg_inventory_screen.dart وdaily_report_v2_screen.dart"
+                                    ],
+                          "itemsEn":  [
+                                          "Converted 2-column mobile action cards in admin_dashboard_screen.dart to vertical cards with IntrinsicHeight",
+                                          "Rebuilt _buildResultRow, added _calcResponsiveRow, and enabled isExpanded across field_calculators_screen.dart",
+                                          "Enabled isExpanded on 21 additional dropdowns across 14 screens and wrapped egg balance rows cleanly"
+                                      ]
+                      }
+                  ],
+    "notes":  "يتم تثبيت التحديث بأمان تام فوق نسختك الحالية دون أي مساس ببياناتك المحفوظة.",
+    "notesEn":  "The update installs safely over your current installation without affecting any of your saved data."
 }
