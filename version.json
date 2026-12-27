@@ -1,42 +1,40 @@
 {
-    "version":  "2.73.0",
-    "build":  101,
+    "version":  "2.74.0",
+    "build":  102,
     "releaseDate":  "2026-12-27",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.73.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.73.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.73.0/Reesh_setup.exe",
-    "windowsSha256":  "17fbf74587151bc8d997caee22d7ccf308db1e7c3d3ebaec4e36b1cd44828331",
-    "androidSha256":  "2adcc58d8a107da6302f2aeb984a8b162a0e1cc8f5a395c1325ac2e59d66fb4c",
-    "title":  "منظومة ريش v2.73.0 — تزامن الثيم الفاتح/الداكن وإصلاح شامل لواجهة الموبايل",
-    "titleEn":  "Reesh ERP v2.73.0 — Theme Sync \u0026 Verified Mobile UI Polish",
-    "summary":  "القضاء التام على اختلاط البطاقات البيضاء بالخلفيات الداكنة عند بدء التشغيل أو تبديل الثيم، وتخطيط عمودي آمن لبطاقات لوحة التحكم على الموبايل دون قصّ النصوص، وإصلاح خروج نتائج حاسبات المهندس وتداخل القوائم المنسدلة وترويسة إدارة الدورة.",
-    "summaryEn":  "Eliminated Dark/Light theme mismatch on startup and live toggling, added safe vertical mobile cards in Admin Dashboard with full Arabic titles, fixed Field Calculators overflows \u0026 dropdown collisions, and polished Cycle Management mobile header \u0026 active cycle card.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.74.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.74.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.74.0/Reesh_setup.exe",
+    "windowsSha256":  "40a86f0b49a6b47c6067a50681a0480cfcfaa05de7fc38b134f416fb9f787214",
+    "androidSha256":  "75967b0cd75ec26fb2bfb631a450d8544e01be9f9e5d2857b9b5f13c182d7a02",
+    "title":  "منظومة ريش v2.74.0 — إصلاح التبديل الحي الفوري بين الوضع الداكن والفاتح",
+    "titleEn":  "Reesh ERP v2.74.0 — Instant Atomic Dark/Light Live Theme Switching",
+    "summary":  "القضاء النهائي على تداخل ألوان أزرار «مظهر التطبيق» والعناوين والأيقونات عند التبديل الحي بين الوضعين الداكن والفاتح عبر إلغاء نافذة التأخير الانتقالية (200ms) ومزامنة AppColors ذرياً من الإطار الأول.",
+    "summaryEn":  "Eliminated mixed button/title/icon colors when toggling live between Dark and Light modes by removing the 200ms AnimatedTheme race window and syncing AppColors atomically from frame 1.",
     "highlights":  [
-                       "مزامنة فورية للثيم الفاتح والداكن قبل بدء التشغيل وعند التبديل الحي لمنع اختلاط البطاقات البيضاء مع الخلفية الداكنة في جميع الشاشات",
-                       "بطاقات عمودية متوازنة في لوحة التحكم الرئيسية على الموبايل تُظهر جميع العناوين العربية كاملة دون قصّ (...) أو اختفاء",
-                       "إصلاح خروج نتائج حاسبات المهندس خارج البطاقات وتداخل قائمة خلايا التبريد فوق مفتاح البطاريات عبر جميع التبويبات الأربعة",
-                       "إصلاح Overflow بطاقة الدورة النشطة وتنظيم شريط شاشة إدارة الدورة على الموبايل بقائمة منبثقة نظيفة، وتأمين 25 قائمة منسدلة عبر التطبيق"
+                       "تبديل حي فوري ومتزامن 100% بين الوضعين الداكن والفاتح (داكن / فاتح / تلقائي) دون بقاء أزرار سوداء أو نصوص بيضاء على خلفيات فاتحة",
+                       "إلغاء نافذة التضارب الانتقالية في MaterialApp ومزامنة ألوان جميع الشاشات والأيقونات الذهبية من الإطار الأول",
+                       "التحقق البرمجي والبصري الشامل بمحاكاة 60 إطاراً/ثانية في كلا الاتجاهين (داكن ← فاتح ← داكن)"
                    ],
     "highlightsEn":  [
-                         "Pre-runApp saved theme loading and synchronized live tree rebuild preventing mixed Light/Dark cards across all screens",
-                         "Safe vertical 2-column mobile cards in Admin Dashboard showing full Arabic titles with balanced heights",
-                         "Fixed Field Calculators result rows, Wrap chips, and Cooling Pad dropdown/switch stacking across all 4 tabs",
-                         "Fixed active cycle card overflows \u0026 mobile AppBar crowding in Cycle Management, plus isExpanded on 25 dropdowns app-wide"
+                         "Instant 100% synchronized Dark \u003c-\u003e Light live switching across all appearance chips, titles, and icons",
+                         "Removed MaterialApp 200ms AnimatedTheme race window and synced AppColors authoritatively from frame 1",
+                         "Verified via 60fps frame-by-frame live toggle widget tests and real visual screenshots in both directions"
                      ],
     "changelog":  [
                       {
-                          "category":  "تزامن الثيم وواجهة الموبايل (متحقق بصرياً)",
-                          "categoryEn":  "Theme Sync \u0026 Visually Verified Mobile UI",
+                          "category":  "التبديل الحي للثيم (متحقق بصرياً عند 60fps)",
+                          "categoryEn":  "Live Theme Switching (Verified at 60fps)",
                           "items":  [
-                                        "تحميل الثيم المحفوظ قبل runApp وإضافة ThemeProvider.rebuildMountedTree() لمزامنة جميع الشاشات المفتوحة فوراً عند تبديل الثيم",
-                                        "تحويل بطاقات العمودين في admin_dashboard_screen.dart إلى تخطيط عمودي آمن على الموبايل بدون LayoutBuilder داخل IntrinsicHeight",
-                                        "إصلاح نتائج وحقول وتبويبات field_calculators_screen.dart وبطاقة الدورة والشريط العلوي في cycle_management_screen.dart وتفعيل isExpanded على 25 قائمة منسدلة"
+                                        "تعيين themeAnimationDuration: Duration.zero في lib/main.dart واشتقاق AppColors.setDark مباشرة من themeProvider وMediaQuery لمنع ارتداد الألوان أثناء الانتقال",
+                                        "ربط شاشة الإعدادات بـ Theme.of(context) ومزامنة أزرار «داكن / فاتح / تلقائي» لحظياً مع بقية عناصر الواجهة",
+                                        "إضافة اختبار 60fps للتبديل الحي على شاشة الإعدادات الحقيقية واجتياز 19/19 اختباراً بـ 0 أخطاء تحليل"
                                     ],
                           "itemsEn":  [
-                                          "Loaded saved theme before runApp and added ThemeProvider.rebuildMountedTree() for instant synchronized Dark/Light switching",
-                                          "Implemented safe vertical mobile cards in admin_dashboard_screen.dart without LayoutBuilder inside IntrinsicHeight",
-                                          "Fixed Field Calculators responsive rows/dropdowns, Cycle Management active cycle card \u0026 mobile AppBar, and 25 dropdowns across 15 screens"
+                                          "Set themeAnimationDuration: Duration.zero in lib/main.dart and derived AppColors.setDark directly from themeProvider \u0026 MediaQuery",
+                                          "Bound SettingsScreen to Theme.of(context) and made appearance chips update synchronously with the rest of the UI",
+                                          "Added 60fps frame-by-frame SettingsScreen live toggle test (19/19 tests passing, 0 analyzer issues)"
                                       ]
                       }
                   ],
