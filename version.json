@@ -1,50 +1,50 @@
 {
-    "version":  "2.77.0",
-    "build":  105,
-    "releaseDate":  "2026-12-28",
+    "version":  "2.78.0",
+    "build":  106,
+    "releaseDate":  "2026-12-29",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.77.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.77.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.77.0/Reesh_setup.exe",
-    "windowsSha256":  "956909d9cdbd43db96c16ee068c5a39ca0520fd61799e4b34aa0f7384dd3f17e",
-    "androidSha256":  "b54b12fe040e40a046fcc79bb21fa9c86dfd72c656356f9aea594e2cd0ed4846",
-    "title":  "منظومة ريش v2.77.0 — تحسين أمان الجلسات ومؤشر الصحة الحي",
-    "titleEn":  "Reesh ERP v2.77.0 — Enhanced Session Security \u0026 Live Health Index",
-    "summary":  "تحديث يعزز أمان واستقرار الجلسات عند الدخول من أكثر من جهاز، ويقدم مؤشر صحة حيّاً ودقيقاً للشركة والمزارع مع نافذة تفصيل واضحة لأسباب التقييم.",
-    "summaryEn":  "Enhances multi-device session security and stability, and introduces an accurate live Company Health Index with a clear interactive breakdown.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.78.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.78.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.78.0/Reesh_setup.exe",
+    "windowsSha256":  "e9a81d43d3f096815130699fa62683bbfd7e419730ac6e6aea3580c1901e75c4",
+    "androidSha256":  "c48d324389cfced876b0bd850dd98fd2a36eeb30b48581a816151c6074811933",
+    "title":  "منظومة ريش v2.78.0 — تحسين التحديث التلقائي على ويندوز وأمان الجلسات",
+    "titleEn":  "Reesh ERP v2.78.0 — Seamless Windows Updates \u0026 Session Security",
+    "summary":  "تحديث يحسّن موثوقية تثبيت التحديثات التلقائية داخل نسخة ويندوز بسلاسة تامة، مع تعزيز أمان الجلسات ومؤشر الصحة الحي للشركة والمزارع.",
+    "summaryEn":  "Improves in-app automatic update reliability on Windows desktop, alongside enhanced multi-device session security and the live Company Health Index.",
     "highlights":  [
+                       "إطلاق فوري ومباشر لمثبّت التحديث داخل نسخة ويندوز بعد اكتمال التنزيل دون الحاجة لإعادة المحاولة أو إعادة التحميل",
                        "إنهاء فوري وسلس للجلسة السابقة مع عرض التنبيه الأمني والانتقال المباشر لشاشة تسجيل الدخول عند فتح الحساب من جهاز آخر",
-                       "مؤشر صحة حي للشركة يُحسب تلقائياً من الأداء الفعلي للمزارع والقطيع (النافق، الأوزان، التحصينات، العلف، انتظام التقارير، والصيدلية)",
-                       "نافذة تفصيل تفاعلية عند النقر على بطاقة «مؤشر الصحة» تعرض أسباب التقييم وتفاصيل كل مزرعة مع إمكانية التحديث الفوري"
+                       "مؤشر صحة حي للشركة يُحسب تلقائياً من أداء المزارع والقطيع مع نافذة تفصيل تفاعلية لكل مزرعة"
                    ],
     "highlightsEn":  [
+                         "Direct, reliable launch of the Windows update installer as soon as download completes, with zero re-downloading on retry",
                          "Instant, smooth sign-out to the login screen with a clear security alert whenever the account is opened on another device",
-                         "Live Company Health Index calculated automatically from real farm and flock indicators (mortality, weights, vaccinations, feed, report regularity, and pharmacy)",
-                         "Interactive breakdown view on tapping the Health Index card showing each contributing factor by farm with instant refresh"
+                         "Live Company Health Index calculated automatically from real farm and flock indicators with an interactive per-farm breakdown"
                      ],
     "changelog":  [
                       {
-                          "category":  "أمان الجلسات والاستقرار",
-                          "categoryEn":  "Session Security \u0026 Stability",
+                          "category":  "التحديث التلقائي على ويندوز",
+                          "categoryEn":  "Windows Automatic Updates",
                           "items":  [
-                                        "تحسين آلية إنهاء الجلسة تلقائياً عند تسجيل الدخول من جهاز آخر لضمان العودة الفورية لشاشة الدخول دون بقاء أي شاشات مفتوحة",
-                                        "تحسين استقرار التنقل بين لوحة الشركات ولوحة التحكم والإعدادات على الموبايل وسطح المكتب"
+                                        "إصلاح إطلاق مثبّت التحديث تلقائياً بعد اكتمال التنزيل داخل نسخة سطح المكتب مع دعم كامل لنافذة صلاحيات ويندوز",
+                                        "الاحتفاظ بملف التحديث المنزَّل عند إلغاء الإذن لتشغيله فوراً عند إعادة المحاولة دون تحميله مجدداً"
                                     ],
                           "itemsEn":  [
-                                          "Improved automatic sign-out when logging in from another device so the app returns immediately to the login screen",
-                                          "Improved navigation stability between the companies dashboard, farm dashboard, and settings across mobile and desktop"
+                                          "Fixed automatic installer launch after download completes on Windows desktop with native Windows permission prompt support",
+                                          "Preserves the verified update package if permission is cancelled so retrying launches immediately without re-downloading"
                                       ]
                       },
                       {
-                          "category":  "مؤشر صحة الشركة والمزارع",
-                          "categoryEn":  "Company \u0026 Farm Health Index",
+                          "category":  "أمان الجلسات والاستقرار ومؤشر الصحة",
+                          "categoryEn":  "Session Security, Stability \u0026 Health Index",
                           "items":  [
-                                        "تفعيل حساب مؤشر الصحة الحي للشركة بنسبة مئوية دقيقة مبنية على حالة القطيع وانتظام العمل خلال آخر 7 أيام",
-                                        "إتاحة النقر على بطاقة مؤشر الصحة لاستعراض تفاصيل المزارع وأسباب التقييم وتحديث القراءة فورياً"
+                                        "ضمان العودة الفورية لشاشة تسجيل الدخول عند فتح الحساب من جهاز آخر مع تحسين استقرار التنقل بين الشركات والإعدادات",
+                                        "تفعيل مؤشر الصحة الحي للشركة ونافذة التفصيل التفاعلية لأسباب التقييم عبر المزارع"
                                     ],
                           "itemsEn":  [
-                                          "Activated live percentage-based Company Health Index reflecting actual flock health and daily operations over the last 7 days",
-                                          "Added tap-to-inspect breakdown on the Health Index card with per-farm details and instant refresh"
+                                          "Ensured immediate return to the login screen when signing in from another device, with smoother navigation across dashboards and settings",
+                                          "Activated the live Company Health Index and interactive per-farm breakdown view"
                                       ]
                       }
                   ],
