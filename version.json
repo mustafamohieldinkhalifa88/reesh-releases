@@ -1,40 +1,42 @@
 {
-    "version":  "2.74.0",
-    "build":  102,
-    "releaseDate":  "2026-12-27",
+    "version":  "2.75.0",
+    "build":  103,
+    "releaseDate":  "2026-12-28",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.74.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.74.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.74.0/Reesh_setup.exe",
-    "windowsSha256":  "40a86f0b49a6b47c6067a50681a0480cfcfaa05de7fc38b134f416fb9f787214",
-    "androidSha256":  "75967b0cd75ec26fb2bfb631a450d8544e01be9f9e5d2857b9b5f13c182d7a02",
-    "title":  "منظومة ريش v2.74.0 — إصلاح التبديل الحي الفوري بين الوضع الداكن والفاتح",
-    "titleEn":  "Reesh ERP v2.74.0 — Instant Atomic Dark/Light Live Theme Switching",
-    "summary":  "القضاء النهائي على تداخل ألوان أزرار «مظهر التطبيق» والعناوين والأيقونات عند التبديل الحي بين الوضعين الداكن والفاتح عبر إلغاء نافذة التأخير الانتقالية (200ms) ومزامنة AppColors ذرياً من الإطار الأول.",
-    "summaryEn":  "Eliminated mixed button/title/icon colors when toggling live between Dark and Light modes by removing the 200ms AnimatedTheme race window and syncing AppColors atomically from frame 1.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.75.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.75.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.75.0/Reesh_setup.exe",
+    "windowsSha256":  "79157bde514d57673503466310d648acafa7514422c4d47d809309b16c22017c",
+    "androidSha256":  "6e58dd7f055cdc8c86f644acb05d99d3dc0eabba1df6c6cc0498678e38b12ee7",
+    "title":  "منظومة ريش v2.75.0 — إصدار الإطلاق الذهبي (تحصين الأمان والنسخ الاحتياطي والتحديث)",
+    "titleEn":  "Reesh ERP v2.75.0 — Golden Launch Hardening Release",
+    "summary":  "إصدار ما قبل الإطلاق الشامل: نسخ احتياطي كامل بلا حد 1,000 صف مع استعادة متوافقة مع الصيدلية ونقل نسخ ويندوز إلى المستندات، وتحديث تلقائي سلس لويندوز بصلاحيات UAC، وتحصين التراخيص والإشعارات والواجهات.",
+    "summaryEn":  "Pre-launch QA/QC hardening release: full paginated backups with pharmacy-compatible restore and safe Windows Documents backup folder, UAC-enabled Windows in-app updater, forced-logout push cleanup, stable hardware fingerprinting, and live security hardening.",
     "highlights":  [
-                       "تبديل حي فوري ومتزامن 100% بين الوضعين الداكن والفاتح (داكن / فاتح / تلقائي) دون بقاء أزرار سوداء أو نصوص بيضاء على خلفيات فاتحة",
-                       "إلغاء نافذة التضارب الانتقالية في MaterialApp ومزامنة ألوان جميع الشاشات والأيقونات الذهبية من الإطار الأول",
-                       "التحقق البرمجي والبصري الشامل بمحاكاة 60 إطاراً/ثانية في كلا الاتجاهين (داكن ← فاتح ← داكن)"
+                       "نسخ احتياطي كامل مع ترقيم صفحات بلا حد 1,000 صف، واستعادة متوافقة 100% مع الصيدلية والمزارع المؤرشفة، وحفظ نسخ ويندوز بأمان في مجلد المستندات",
+                       "إصلاح التحديث التلقائي داخل برنامج ويندوز لدعم نافذة UAC للمستخدم العادي، وتعميم فحص التحديثات والتحقق من SHA-256 لجميع الأدوار",
+                       "إيقاف الإشعارات وتنظيف بيانات الجلسة فورياً عند تعطيل الحساب أو الطرد، وتثبيت بصمة الجهاز ضد تحديثات النظام والمتصفح",
+                       "تحصين السيرفر ودالة الإشعارات، وإصلاح شعار تأسيس الشركة، وقوائم مخزن البيض، وتخزين الويب المؤقت"
                    ],
     "highlightsEn":  [
-                         "Instant 100% synchronized Dark \u003c-\u003e Light live switching across all appearance chips, titles, and icons",
-                         "Removed MaterialApp 200ms AnimatedTheme race window and synced AppColors authoritatively from frame 1",
-                         "Verified via 60fps frame-by-frame live toggle widget tests and real visual screenshots in both directions"
+                         "Full paginated backups (no 1,000-row truncation), Phase 47 pharmacy-compatible restore, and safe Documents/Reesh_Backups folder on Windows",
+                         "UAC-compatible Windows in-app updater launch, startup update checks for all roles, and SHA-256 verified Settings update flow",
+                         "Automatic push token \u0026 cache cleanup on forced logout/deactivation, plus stable OS-patch-resilient hardware fingerprinting",
+                         "Server RPC \u0026 Edge Function fail-closed hardening, company registration logo fix, egg dropdown fixes, and instant web root cache refresh"
                      ],
     "changelog":  [
                       {
-                          "category":  "التبديل الحي للثيم (متحقق بصرياً عند 60fps)",
-                          "categoryEn":  "Live Theme Switching (Verified at 60fps)",
+                          "category":  "تحصين الأمان والنسخ الاحتياطي والتحديث (QA/QC)",
+                          "categoryEn":  "Security, Backup/Restore \u0026 Auto-Update Hardening",
                           "items":  [
-                                        "تعيين themeAnimationDuration: Duration.zero في lib/main.dart واشتقاق AppColors.setDark مباشرة من themeProvider وMediaQuery لمنع ارتداد الألوان أثناء الانتقال",
-                                        "ربط شاشة الإعدادات بـ Theme.of(context) ومزامنة أزرار «داكن / فاتح / تلقائي» لحظياً مع بقية عناصر الواجهة",
-                                        "إضافة اختبار 60fps للتبديل الحي على شاشة الإعدادات الحقيقية واجتياز 19/19 اختباراً بـ 0 أخطاء تحليل"
+                                        "ترقيم صفحات كامل في BackupService، وحفظ نسخ ويندوز في Documents\\\\Reesh_Backups، وتوافق الاستعادة مع الصيدلية والمزارع المؤرشفة والاعتماد الدائري",
+                                        "إطلاق مثبّت ويندوز عبر ShellExecute لدعم UAC، وتعميم فحص التحديث الإلزامي عبر AuthGate وربط زر الإعدادات بـ UpdateModal",
+                                        "تنظيف توكن الإشعارات ومفاتيح التخزين عند الخروج القسري، وبصمة جهاز مستقرة، وإصلاح شعار register_company_screen، وإغلاق الدوال القديمة على السيرفر"
                                     ],
                           "itemsEn":  [
-                                          "Set themeAnimationDuration: Duration.zero in lib/main.dart and derived AppColors.setDark directly from themeProvider \u0026 MediaQuery",
-                                          "Bound SettingsScreen to Theme.of(context) and made appearance chips update synchronously with the rest of the UI",
-                                          "Added 60fps frame-by-frame SettingsScreen live toggle test (19/19 tests passing, 0 analyzer issues)"
+                                          "Added full pagination \u0026 chunked restore in BackupService, moved Windows default backups to Documents\\\\Reesh_Backups, and aligned restore with Phase 47 pharmacy rules",
+                                          "Fixed Windows UAC installer elevation via Start-Process, enabled startup update checks for Engineers \u0026 Super Admin, and routed Settings Update through UpdateModal",
+                                          "Cleaned up FCM tokens \u0026 local caches on forced sign-out, stabilized hardware fingerprints, fixed registration screen logo, and dropped legacy server RPC overloads"
                                       ]
                       }
                   ],
