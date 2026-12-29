@@ -1,52 +1,40 @@
 {
-    "version":  "2.79.0",
-    "build":  107,
+    "version":  "2.80.0",
+    "build":  108,
     "releaseDate":  "2026-12-29",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.79.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.79.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.79.0/Reesh_setup.exe",
-    "windowsSha256":  "aab62bc82e402781ced7450de740742a36bd96801bfcd4120f7aa57afa81f7aa",
-    "androidSha256":  "939bb8118bebc70e2eada981b993cedb4e40106e80f803be1112c7bfed6d9637",
-    "title":  "منظومة ريش v2.79.0 — حاسبة الجرعات وصرف أدوية الصيدلية",
-    "titleEn":  "Reesh ERP v2.79.0 — Flexible Medicine Dispensing \u0026 Dose Calculator",
-    "summary":  "تحديث يضيف طريقتَين واضحتَين لتسجيل استهلاك الأدوية في التقرير اليومي: إدخال إجمالي المسحوب للمزرعة مباشرةً كخيار افتراضي، أو الحساب التلقائي من الجرعة لكل لتر ماء، مع تحديث دليل المستخدم.",
-    "summaryEn":  "Adds two clear methods for recording farm medicine withdrawals in daily reports: entering the direct whole-farm total by default, or calculating automatically from the water dose per liter, alongside updated user documentation.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.80.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.80.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.80.0/Reesh_setup.exe",
+    "windowsSha256":  "9e596348af356bf0947d06b0e4f016ae88fe534f5d4ec174997ccd2047205d39",
+    "androidSha256":  "882eb56f086ef54fc45e9609aa21ec80ececcef299b1ad1d520446dd7d39bdba",
+    "title":  "منظومة ريش v2.80.0 — تحسين تنسيق التقارير المطبوعة (PDF)",
+    "titleEn":  "Reesh ERP v2.80.0 — Improved Printable PDF Report Tables",
+    "summary":  "تحديث يحسّن تنسيق جداول التقارير المطبوعة (PDF) للأدوية خلال الدورة والمعاملات البيطرية وتصفية البياعات لضمان وضوح جميع رؤوس الأعمدة والأسماء عند الطباعة والمشاركة.",
+    "summaryEn":  "Enhances printable PDF report table formatting for cycle medicines, veterinary treatments, and sales settlements so all column headers and names print cleanly.",
     "highlights":  [
-                       "توضيح إدخال إجمالي الكمية المسحوبة من صيدلية المزرعة لليوم بالكامل كخيار افتراضي في التقرير اليومي",
-                       "إضافة حاسبة اختيارية لحساب إجمالي الدواء تلقائياً من الجرعة لكل لتر ماء ومدة السقوة ونطاق العنابر",
-                       "إظهار الجرعة وإجمالي المسحوب والرصيد المتبقي بوضوح في شاشة التقرير وتقارير الطباعة (PDF)"
+                       "إصلاح وضوح وتنسيق رؤوس الأعمدة في جدول الأدوية خلال الدورة بملف التقرير المجمع (PDF)",
+                       "تحسين عرض أسماء الأدوية بفصل الاسم العلمي في سطر مستقل أسفل الاسم التجاري لسهولة القراءة",
+                       "تحسين تناسق أعمدة جدول المعاملات البيطرية وجداول تصفية البياعات وكارتات الميزان عند الطباعة"
                    ],
     "highlightsEn":  [
-                         "Clear whole-farm total pharmacy withdrawal entry as the default method in daily reports",
-                         "Optional water-dose calculator computing total consumption automatically from dose per liter, duration, and selected barns",
-                         "Displays both dosage rate and total withdrawn quantity alongside remaining farm stock in reports and PDF exports"
+                         "Fixed column header spacing and readability in the Cycle Medicines table of consolidated PDF reports",
+                         "Cleaner medicine display placing the generic name on its own line below the trade name",
+                         "Improved column proportions across veterinary treatments and sales settlement PDF tables"
                      ],
     "changelog":  [
                       {
-                          "category":  "صيدلية المزرعة والتقرير اليومي",
-                          "categoryEn":  "Farm Pharmacy \u0026 Daily Reports",
+                          "category":  "التقارير المطبوعة (PDF)",
+                          "categoryEn":  "Printable PDF Reports",
                           "items":  [
-                                        "اعتماد إدخال إجمالي الكمية المسحوبة لليوم بالكامل كوضع افتراضي واضح لمنع الخلط مع تركيز اللتر",
-                                        "إضافة خيار الحساب التلقائي من الجرعة لكل لتر ماء بناءً على ضعف العلف اليومي ومدة السقوة (8 أو 12 أو 24 ساعة) مع دعم اختيار عنابر محددة والتحويل الآلي للوحدات",
-                                        "إظهار تفاصيل طريقة الحساب والكمية الإجمالية المسحوبة في عرض التقرير اليومي وملفات PDF"
+                                        "ضبط عروض الأعمدة في جدول الأدوية خلال الدورة (مع أو بدون عمود التكلفة) لمنع انكسار رؤوس الأعمدة العربية عند الطباعة",
+                                        "تحسين عرض أسماء الأدوية في التقرير المجمع لسهولة المراجعة أمام إدارة الشركة والطبيب المشرف",
+                                        "تحسين تناسق عروض الأعمدة في جدول المعاملات البيطرية اليومية وجداول البياعات وكارتات الميزان"
                                     ],
                           "itemsEn":  [
-                                          "Set whole-farm total withdrawn quantity as the clear default entry mode to avoid confusion with per-liter dosage",
-                                          "Added optional automatic calculation from dose per liter based on daily feed and treatment hours (8h, 12h, or 24h) with barn selection and automatic unit conversion",
-                                          "Show calculation details and total withdrawn quantity clearly in daily report views and PDF printouts"
-                                      ]
-                      },
-                      {
-                          "category":  "الاستقرار والتوثيق",
-                          "categoryEn":  "Stability \u0026 Documentation",
-                          "items":  [
-                                        "تحديث دليل المستخدم الشامل بأحدث مزايا صيدلية المزرعة ومؤشر الصحة الحي والوضع الفاتح والبياعات المتعددة",
-                                        "تحسينات عامة على توافق النسخ الاحتياطي وتنسيق العرض على الشاشات الضيقة وباللغتين العربية والإنجليزية"
-                                    ],
-                          "itemsEn":  [
-                                          "Updated the illustrated User Guide with the latest farm pharmacy, live health index, light theme, and multi-truck sales features",
-                                          "General improvements to backup compatibility, narrow mobile layout, and Arabic/English formatting"
+                                          "Balanced column widths in the Cycle Medicines table (with or without cost) to prevent broken Arabic headers",
+                                          "Improved readability of medicine names in consolidated cycle reports for management and veterinary review",
+                                          "Refined column layout in daily treatments and sales weighbridge settlement PDF tables"
                                       ]
                       }
                   ],
