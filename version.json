@@ -1,50 +1,52 @@
 {
-    "version":  "2.78.0",
-    "build":  106,
+    "version":  "2.79.0",
+    "build":  107,
     "releaseDate":  "2026-12-29",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.78.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.78.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.78.0/Reesh_setup.exe",
-    "windowsSha256":  "e9a81d43d3f096815130699fa62683bbfd7e419730ac6e6aea3580c1901e75c4",
-    "androidSha256":  "c48d324389cfced876b0bd850dd98fd2a36eeb30b48581a816151c6074811933",
-    "title":  "منظومة ريش v2.78.0 — تحسين التحديث التلقائي على ويندوز وأمان الجلسات",
-    "titleEn":  "Reesh ERP v2.78.0 — Seamless Windows Updates \u0026 Session Security",
-    "summary":  "تحديث يحسّن موثوقية تثبيت التحديثات التلقائية داخل نسخة ويندوز بسلاسة تامة، مع تعزيز أمان الجلسات ومؤشر الصحة الحي للشركة والمزارع.",
-    "summaryEn":  "Improves in-app automatic update reliability on Windows desktop, alongside enhanced multi-device session security and the live Company Health Index.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.79.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.79.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.79.0/Reesh_setup.exe",
+    "windowsSha256":  "aab62bc82e402781ced7450de740742a36bd96801bfcd4120f7aa57afa81f7aa",
+    "androidSha256":  "939bb8118bebc70e2eada981b993cedb4e40106e80f803be1112c7bfed6d9637",
+    "title":  "منظومة ريش v2.79.0 — حاسبة الجرعات وصرف أدوية الصيدلية",
+    "titleEn":  "Reesh ERP v2.79.0 — Flexible Medicine Dispensing \u0026 Dose Calculator",
+    "summary":  "تحديث يضيف طريقتَين واضحتَين لتسجيل استهلاك الأدوية في التقرير اليومي: إدخال إجمالي المسحوب للمزرعة مباشرةً كخيار افتراضي، أو الحساب التلقائي من الجرعة لكل لتر ماء، مع تحديث دليل المستخدم.",
+    "summaryEn":  "Adds two clear methods for recording farm medicine withdrawals in daily reports: entering the direct whole-farm total by default, or calculating automatically from the water dose per liter, alongside updated user documentation.",
     "highlights":  [
-                       "إطلاق فوري ومباشر لمثبّت التحديث داخل نسخة ويندوز بعد اكتمال التنزيل دون الحاجة لإعادة المحاولة أو إعادة التحميل",
-                       "إنهاء فوري وسلس للجلسة السابقة مع عرض التنبيه الأمني والانتقال المباشر لشاشة تسجيل الدخول عند فتح الحساب من جهاز آخر",
-                       "مؤشر صحة حي للشركة يُحسب تلقائياً من أداء المزارع والقطيع مع نافذة تفصيل تفاعلية لكل مزرعة"
+                       "توضيح إدخال إجمالي الكمية المسحوبة من صيدلية المزرعة لليوم بالكامل كخيار افتراضي في التقرير اليومي",
+                       "إضافة حاسبة اختيارية لحساب إجمالي الدواء تلقائياً من الجرعة لكل لتر ماء ومدة السقوة ونطاق العنابر",
+                       "إظهار الجرعة وإجمالي المسحوب والرصيد المتبقي بوضوح في شاشة التقرير وتقارير الطباعة (PDF)"
                    ],
     "highlightsEn":  [
-                         "Direct, reliable launch of the Windows update installer as soon as download completes, with zero re-downloading on retry",
-                         "Instant, smooth sign-out to the login screen with a clear security alert whenever the account is opened on another device",
-                         "Live Company Health Index calculated automatically from real farm and flock indicators with an interactive per-farm breakdown"
+                         "Clear whole-farm total pharmacy withdrawal entry as the default method in daily reports",
+                         "Optional water-dose calculator computing total consumption automatically from dose per liter, duration, and selected barns",
+                         "Displays both dosage rate and total withdrawn quantity alongside remaining farm stock in reports and PDF exports"
                      ],
     "changelog":  [
                       {
-                          "category":  "التحديث التلقائي على ويندوز",
-                          "categoryEn":  "Windows Automatic Updates",
+                          "category":  "صيدلية المزرعة والتقرير اليومي",
+                          "categoryEn":  "Farm Pharmacy \u0026 Daily Reports",
                           "items":  [
-                                        "إصلاح إطلاق مثبّت التحديث تلقائياً بعد اكتمال التنزيل داخل نسخة سطح المكتب مع دعم كامل لنافذة صلاحيات ويندوز",
-                                        "الاحتفاظ بملف التحديث المنزَّل عند إلغاء الإذن لتشغيله فوراً عند إعادة المحاولة دون تحميله مجدداً"
+                                        "اعتماد إدخال إجمالي الكمية المسحوبة لليوم بالكامل كوضع افتراضي واضح لمنع الخلط مع تركيز اللتر",
+                                        "إضافة خيار الحساب التلقائي من الجرعة لكل لتر ماء بناءً على ضعف العلف اليومي ومدة السقوة (8 أو 12 أو 24 ساعة) مع دعم اختيار عنابر محددة والتحويل الآلي للوحدات",
+                                        "إظهار تفاصيل طريقة الحساب والكمية الإجمالية المسحوبة في عرض التقرير اليومي وملفات PDF"
                                     ],
                           "itemsEn":  [
-                                          "Fixed automatic installer launch after download completes on Windows desktop with native Windows permission prompt support",
-                                          "Preserves the verified update package if permission is cancelled so retrying launches immediately without re-downloading"
+                                          "Set whole-farm total withdrawn quantity as the clear default entry mode to avoid confusion with per-liter dosage",
+                                          "Added optional automatic calculation from dose per liter based on daily feed and treatment hours (8h, 12h, or 24h) with barn selection and automatic unit conversion",
+                                          "Show calculation details and total withdrawn quantity clearly in daily report views and PDF printouts"
                                       ]
                       },
                       {
-                          "category":  "أمان الجلسات والاستقرار ومؤشر الصحة",
-                          "categoryEn":  "Session Security, Stability \u0026 Health Index",
+                          "category":  "الاستقرار والتوثيق",
+                          "categoryEn":  "Stability \u0026 Documentation",
                           "items":  [
-                                        "ضمان العودة الفورية لشاشة تسجيل الدخول عند فتح الحساب من جهاز آخر مع تحسين استقرار التنقل بين الشركات والإعدادات",
-                                        "تفعيل مؤشر الصحة الحي للشركة ونافذة التفصيل التفاعلية لأسباب التقييم عبر المزارع"
+                                        "تحديث دليل المستخدم الشامل بأحدث مزايا صيدلية المزرعة ومؤشر الصحة الحي والوضع الفاتح والبياعات المتعددة",
+                                        "تحسينات عامة على توافق النسخ الاحتياطي وتنسيق العرض على الشاشات الضيقة وباللغتين العربية والإنجليزية"
                                     ],
                           "itemsEn":  [
-                                          "Ensured immediate return to the login screen when signing in from another device, with smoother navigation across dashboards and settings",
-                                          "Activated the live Company Health Index and interactive per-farm breakdown view"
+                                          "Updated the illustrated User Guide with the latest farm pharmacy, live health index, light theme, and multi-truck sales features",
+                                          "General improvements to backup compatibility, narrow mobile layout, and Arabic/English formatting"
                                       ]
                       }
                   ],
