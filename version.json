@@ -1,40 +1,40 @@
 {
-    "version":  "2.80.0",
-    "build":  108,
-    "releaseDate":  "2026-12-29",
+    "version":  "2.81.0",
+    "build":  109,
+    "releaseDate":  "2026-12-30",
     "minRequiredVersion":  "2.8.0",
-    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.80.0/Reesh_setup.exe",
-    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.80.0/Reesh.apk",
-    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.80.0/Reesh_setup.exe",
-    "windowsSha256":  "9e596348af356bf0947d06b0e4f016ae88fe534f5d4ec174997ccd2047205d39",
-    "androidSha256":  "882eb56f086ef54fc45e9609aa21ec80ececcef299b1ad1d520446dd7d39bdba",
-    "title":  "منظومة ريش v2.80.0 — تحسين تنسيق التقارير المطبوعة (PDF)",
-    "titleEn":  "Reesh ERP v2.80.0 — Improved Printable PDF Report Tables",
-    "summary":  "تحديث يحسّن تنسيق جداول التقارير المطبوعة (PDF) للأدوية خلال الدورة والمعاملات البيطرية وتصفية البياعات لضمان وضوح جميع رؤوس الأعمدة والأسماء عند الطباعة والمشاركة.",
-    "summaryEn":  "Enhances printable PDF report table formatting for cycle medicines, veterinary treatments, and sales settlements so all column headers and names print cleanly.",
+    "windowsUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.81.0/Reesh_setup.exe",
+    "androidApkUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.81.0/Reesh.apk",
+    "downloadUrl":  "https://github.com/mustafamohieldinkhalifa88/reesh-releases/releases/download/v2.81.0/Reesh_setup.exe",
+    "windowsSha256":  "14ed5597ca64096778b8aee6489465a875c4ce7442af0039e87527d50457e1d5",
+    "androidSha256":  "4550dfc78243ed86f64f8ce1fc0d4bb5843cb3e973ac546935a8a2ff7619f4cf",
+    "title":  "منظومة ريش v2.81.0 — ربط الخزينة والعهد والسندات بدورات المزرعة",
+    "titleEn":  "Reesh ERP v2.81.0 — Linking Treasury, Custodies \u0026 Vouchers to Farm Cycles",
+    "summary":  "تحديث يربط كشوف تسوية العهد وسندات القبض والصرف تلقائياً بالدورة النشطة للمزرعة، مع إمكانية التصفية والاختيار حسب الدورة لتنعكس المصروفات المعتمدة مباشرة في حساب تكلفة الدورة وأرباحها.",
+    "summaryEn":  "Automatically links custody settlements, receipt vouchers, and payment vouchers to the active farm cycle, with cycle filtering and selection so approved expenses reflect directly in cycle cost and profit.",
     "highlights":  [
-                       "إصلاح وضوح وتنسيق رؤوس الأعمدة في جدول الأدوية خلال الدورة بملف التقرير المجمع (PDF)",
-                       "تحسين عرض أسماء الأدوية بفصل الاسم العلمي في سطر مستقل أسفل الاسم التجاري لسهولة القراءة",
-                       "تحسين تناسق أعمدة جدول المعاملات البيطرية وجداول تصفية البياعات وكارتات الميزان عند الطباعة"
+                       "إضافة فلتر اختيار الدورة أعلى شاشة الخزينة والعهد والسندات لعرض جميع الدورات أو دورة محددة أو المصروفات العامة",
+                       "ربط تلقائي لكشوف العهد وسندات القبض والصرف بالدورة النشطة عند الإنشاء مع إمكانية تعديل الدورة المرتبطة في أي وقت",
+                       "إتاحة اعتماد كشوف العهد المفتوحة مباشرة للإدارة ومدير الحسابات لتنعكس فوراً في ورقة تكلفة الدورة وأرباحها"
                    ],
     "highlightsEn":  [
-                         "Fixed column header spacing and readability in the Cycle Medicines table of consolidated PDF reports",
-                         "Cleaner medicine display placing the generic name on its own line below the trade name",
-                         "Improved column proportions across veterinary treatments and sales settlement PDF tables"
+                         "Added a cycle filter bar in Treasury, Custodies \u0026 Vouchers to view all cycles, a specific cycle, or general farm expenses",
+                         "Automatic linking of new custody settlements and vouchers to the active cycle, with full flexibility to edit the linked cycle",
+                         "Enabled direct approval of open custody settlements by management and accounting so approved costs appear immediately in cycle profitability"
                      ],
     "changelog":  [
                       {
-                          "category":  "التقارير المطبوعة (PDF)",
-                          "categoryEn":  "Printable PDF Reports",
+                          "category":  "الخزينة والعهد والسندات",
+                          "categoryEn":  "Treasury, Custodies \u0026 Vouchers",
                           "items":  [
-                                        "ضبط عروض الأعمدة في جدول الأدوية خلال الدورة (مع أو بدون عمود التكلفة) لمنع انكسار رؤوس الأعمدة العربية عند الطباعة",
-                                        "تحسين عرض أسماء الأدوية في التقرير المجمع لسهولة المراجعة أمام إدارة الشركة والطبيب المشرف",
-                                        "تحسين تناسق عروض الأعمدة في جدول المعاملات البيطرية اليومية وجداول البياعات وكارتات الميزان"
+                                        "إظهار شارة الدورة المرتبطة على كل كشف عهدة وسند قبض وصرف لسهولة المتابعة والمراجعة",
+                                        "مزامنة الدورة تلقائياً عند ربط سند قبض بكشف عهدة مفتوح لتغذية رصيد العهدة بدقة",
+                                        "إظهار تنبيه إرشادي واضح عند إنشاء أو تعديل كشف العهدة أو سند الصرف يبيّن دخوله في تكلفة الدورة وأرباحها"
                                     ],
                           "itemsEn":  [
-                                          "Balanced column widths in the Cycle Medicines table (with or without cost) to prevent broken Arabic headers",
-                                          "Improved readability of medicine names in consolidated cycle reports for management and veterinary review",
-                                          "Refined column layout in daily treatments and sales weighbridge settlement PDF tables"
+                                          "Displayed a clear cycle badge on every custody settlement and financial voucher for fast review",
+                                          "Automatically synced the cycle when linking a receipt voucher to an open custody settlement",
+                                          "Added clear guidance when creating or editing settlements and payment vouchers showing their inclusion in cycle cost and profit"
                                       ]
                       }
                   ],
